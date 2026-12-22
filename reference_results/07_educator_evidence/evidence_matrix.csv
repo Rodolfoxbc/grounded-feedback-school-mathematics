@@ -1,0 +1,8 @@
+﻿claim,basis,status
+Reference feedback was generated and validated by educators,researcher declaration + completed review-status records,declared_provenance
+Canonical references match the experimental corpus,case and reference verification across manifests,verified
+Reviewer status is documented,completed enrichment reviewer_status field,verified
+Historical human ratings available,local candidate rating file inventory,no_filled_ratings_found_in_searched_files
+Independence of authors and raters / individual rater agreement,requires separately documented protocol and individual ratings,not_established
+New model outputs independently rated by educators,no such assessment performed in this reproduction,not_established
+Learning gains or actual student utterances,reconstructed corpus and no measured learning outcomes,not_established

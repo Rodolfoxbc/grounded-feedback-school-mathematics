@@ -1,0 +1,10 @@
+﻿metric,value
+raw_rows,525534
+raw_columns,30
+unique_order_id,346860
+student_problem_pairs,342081
+pairs_multiple_orders,4599
+pairs_mixed_correctness,1444
+non_null_answer_text,430750
+students,4217
+problems,26688

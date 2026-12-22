@@ -1,0 +1,2 @@
+model_load_seconds,benchmark_seconds,remaining_loop_seconds,total_session_seconds,historical_unique_generation_seconds,cached_at_benchmark_start,unique_prompts,unique_cases,expanded_rows,peak_cuda_allocated_gib
+250.77992230001837,12.074277599982452,452.1073813000112,1546.3401101999916,463.73371410003165,0,129,130,1418,2.898590564727783

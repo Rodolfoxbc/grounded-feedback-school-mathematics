@@ -1,0 +1,72 @@
+{
+  "protocol": "metric_disagreement_v1",
+  "upstream": {
+    "06": {
+      "case_metrics.csv": "19fdbafea597f64f92b05d291618adfd629ce6d2c10e20b62c2e2b4a28df748b",
+      "metric_summary.csv": "89c01f2e4d6f9a231cf956cd17d0e1a6562e6cf8808214e1a4abb3f8397f2937",
+      "paired_test_comparisons.csv": "f394cfd07041ed3ae2c757892ef9d6e9ba80cfa8d90639ac0d68ca33cc5a9e8b",
+      "reference_seen_analysis.csv": "050f428d9f59c2369385ed7b7ee98a36d1349f7f98ef6339ae19f5ce26cb4d28",
+      "control_variability.csv": "e72254a8656388abaf874dfee38209f26719f96ce3358f62541be4df64595558",
+      "answer_extraction_audit.csv": "5063f960e39e5b57ad95477586c0efd44d83dafd2d0671849eb5c69f410a2f05",
+      "run_config.json": "0bee91229b65329dfb6176e8d54faec104c0bba4d9bacd8eadf2e9f807435f57"
+    },
+    "07": {
+      "reference_diagnostics.csv": "fa0d37a147875d6d72be37588c857503f7f43b471485a2e9e9c277104534f596",
+      "reference_overlap.csv": "1616c7bbf12583c0866de2dfd277b975dce4309a0d018ea7b06e3656c583145b",
+      "run_config.json": "7b95b54edf2fabb9783671e23223a59dd9191137763c186fe1d90a2f87691e61"
+    }
+  },
+  "input_manifest_sha256": "e7e00920ab5cc519f68c8b012e62bf2dc305f5c06315c580ab6c19126309b153",
+  "numeric_correction": "Blank answer_literal is ineligible; set all three mention indicators to missing.",
+  "corrected_numeric_cells": 1518,
+  "seed": 42,
+  "bootstrap_draws": 2000,
+  "sign_flip_draws": 9999,
+  "rank_decimals": 8,
+  "thresholds": [
+    0.75,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "examples_per_group": 5,
+  "correlation_metrics": [
+    "semantic_mpnet",
+    "semantic_minilm",
+    "token_f1",
+    "rouge_l_f1",
+    "exact_match",
+    "word_count",
+    "abs_word_error",
+    "nan_output",
+    "numeric_mention",
+    "output_seen"
+  ],
+  "ranking_metrics": [
+    "semantic_mpnet",
+    "semantic_minilm",
+    "token_f1",
+    "rouge_l_f1",
+    "exact_match"
+  ],
+  "diagnostic_flags": [
+    "nan_output",
+    "numeric_mention",
+    "cued_numeric_mention",
+    "numeric_set_difference",
+    "undo_operand_difference"
+  ],
+  "test_unique_cases": 64,
+  "test_unique_students": 52,
+  "prediction_count": 7830,
+  "test_prediction_count": 4167,
+  "historical_rating_status": "no_filled_ratings_found_in_searched_files",
+  "python": "3.11.15",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.1"
+  },
+  "wall_seconds": 35.74587869999232
+}

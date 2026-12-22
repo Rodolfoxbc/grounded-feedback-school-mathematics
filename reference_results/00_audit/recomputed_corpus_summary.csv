@@ -1,0 +1,4 @@
+﻿split,cases,students,problems,skills,mean_feedback_words
+test,64,52,64,28,26.71875
+train,370,293,364,81,27.37027027027027
+validation,66,48,66,36,27.242424242424242

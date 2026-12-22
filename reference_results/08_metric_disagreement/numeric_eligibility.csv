@@ -1,0 +1,5 @@
+﻿unit,split,observations,eligible,ineligible
+unique_case,test,64,62,2
+unique_case,validation,66,59,7
+prediction_membership,test,4167,4023,144
+prediction_membership,validation,3663,3301,362

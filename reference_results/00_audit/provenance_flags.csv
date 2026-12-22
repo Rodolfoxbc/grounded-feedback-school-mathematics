@@ -1,0 +1,4 @@
+﻿split,reference_present,review_status_ok,nan_token_any,answer_available,exact_match,nan_token_skill,nan_token_problem_text,nan_token_expected_answer,nan_token_student_answer,nan_token_misconception_label,nan_token_teacher_feedback_human
+test,64,64,21,46,0,0,21,0,0,21,21
+train,370,370,102,225,1,0,102,0,0,102,102
+validation,66,66,12,40,0,0,12,0,0,12,12

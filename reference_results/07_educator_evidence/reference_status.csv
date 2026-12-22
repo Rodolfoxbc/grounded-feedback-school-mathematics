@@ -1,0 +1,4 @@
+﻿split,reviewer_status,cases
+test,ok,64
+train,ok,370
+validation,ok,66

@@ -1,0 +1,34 @@
+{
+  "protocol": "educator_reference_evidence_v2",
+  "researcher_declaration": {
+    "educator_feedback_authored_and_validated": true,
+    "statement": "The educator reference feedback was generated and validated by the educators.",
+    "source": "Research team clarification accompanying Notebook 07, 2026-12-16",
+    "independence_of_reference_authors_and_historical_raters": "not established",
+    "individual_rater_ids_or_protocol": "not established by this declaration"
+  },
+  "input_manifest_sha256": "e7e00920ab5cc519f68c8b012e62bf2dc305f5c06315c580ab6c19126309b153",
+  "evaluation_case_metrics_sha256": "19fdbafea597f64f92b05d291618adfd629ce6d2c10e20b62c2e2b4a28df748b",
+  "evaluation_config_sha256": "0bee91229b65329dfb6176e8d54faec104c0bba4d9bacd8eadf2e9f807435f57",
+  "answer_extraction_audit_sha256": "5063f960e39e5b57ad95477586c0efd44d83dafd2d0671849eb5c69f410a2f05",
+  "educator_files": {
+    "completed": {
+      "file": "outputs/educator_enrichment_completed.csv",
+      "sha256": "573d428464b7b9cefdda48dd46c6d5b2b1b647a5ba6c6ffaf2b84dfb3ff6f74e"
+    }
+  },
+  "numeric_eligibility_rule": "Blank answer_literal is ineligible; reference numeric mention set to missing (Notebook 08 rule).",
+  "reference_cases": 500,
+  "unique_normalized_references": 105,
+  "review_status_counts": {
+    "ok": 500
+  },
+  "historical_rating_status": "no_filled_ratings_found_in_searched_files",
+  "rating_files": [],
+  "python": "3.11.15",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.5"
+  },
+  "wall_seconds": 20.31919760000892
+}

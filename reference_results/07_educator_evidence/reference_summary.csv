@@ -1,0 +1,5 @@
+﻿split,cases,students,review_status_ok,nonblank_references,unique_references,repeated_reference_cases,corpus_repeated_reference_cases,modal_reference_count,modal_reference_fraction,mean_reference_words,sd_reference_words,nan_any_cases,nan_reference_cases
+all,500,393,500,500,105,454,454,135,0.27,27.27,3.901222767050904,135,135
+test,64,52,64,64,29,45,58,21,0.328125,26.71875,3.5207716957129347,21,21
+train,370,293,370,370,90,328,339,102,0.2756756756756757,27.37027027027027,3.9338269543412587,102,102
+validation,66,48,66,66,39,38,57,12,0.18181818181818182,27.242424242424242,4.076426059337936,12,12

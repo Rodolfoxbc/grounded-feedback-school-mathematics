@@ -1,0 +1,15 @@
+scenario,split,cases,mean_tokens,max_tokens,mean_supervised_tokens
+S1_original,train,370,133.74594594594595,182,32.99189189189189
+S1_original,validation,66,133.3181818181818,175,32.74242424242424
+S2_nan_filtered,train,268,137.5,182,33.75
+S2_nan_filtered,validation,54,135.40740740740742,175,33.129629629629626
+S3_problem_disjoint,train,337,134.25816023738872,182,33.08011869436202
+S3_problem_disjoint,validation,65,133.03076923076924,175,32.76923076923077
+S4_reference_disjoint,train,85,140.47058823529412,182,35.28235294117647
+S4_reference_disjoint,validation,32,139.625,175,34.21875
+S4_reference_disjoint_control_42,train,85,132.8470588235294,175,32.67058823529412
+S4_reference_disjoint_control_42,validation,32,130.84375,156,31.75
+S4_reference_disjoint_control_43,train,85,132.7058823529412,175,32.77647058823529
+S4_reference_disjoint_control_43,validation,32,137.75,175,33.40625
+S4_reference_disjoint_control_44,train,85,133.0705882352941,175,33.31764705882353
+S4_reference_disjoint_control_44,validation,32,130.5625,152,32.53125

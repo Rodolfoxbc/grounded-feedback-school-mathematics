@@ -1,0 +1,1706 @@
+﻿scenario,split,field,value,count
+S1_original,train,skill,General Mathematics,102
+S1_original,train,skill,Equation Solving Two or Fewer Steps,29
+S1_original,train,skill,Conversion of Fraction Decimals Percents,18
+S1_original,train,skill,Write Linear Equation from Graph,13
+S1_original,train,skill,Multiplication Fractions,11
+S1_original,train,skill,Addition and Subtraction Integers,11
+S1_original,train,skill,Equation Solving More Than Two Steps,9
+S1_original,train,skill,Addition and Subtraction Fractions,7
+S1_original,train,skill,Counting Methods | Probability of Two Distinct Events,7
+S1_original,train,skill,Proportion,6
+S1_original,train,skill,Probability of Two Distinct Events,6
+S1_original,train,skill,Finding Percents,6
+S1_original,train,skill,Circle Graph | Percent Of,6
+S1_original,train,skill,Pattern Finding  | Subtraction Whole Numbers,6
+S1_original,train,skill,Ordering Positive Decimals,6
+S1_original,train,skill,Addition and Subtraction Positive Decimals,6
+S1_original,train,skill,Order of Operations All,5
+S1_original,train,skill,Multiplication and Division Integers,5
+S1_original,train,skill,Square Root,4
+S1_original,train,skill,Pythagorean Theorem,4
+S1_original,train,skill,Venn Diagram,4
+S1_original,train,skill,Scatter Plot,4
+S1_original,train,skill,Median | Table,4
+S1_original,train,skill,Calculations with Similar Figures,4
+S1_original,train,skill,Ordering Integers | Ordering Real Numbers | Square Root,3
+S1_original,train,skill,Area Trapezoid,3
+S1_original,train,skill,Volume Sphere,3
+S1_original,train,skill,Rotations,3
+S1_original,train,skill,Unit Rate,3
+S1_original,train,skill,Percent Of,3
+S1_original,train,skill,Area Irregular Figure,3
+S1_original,train,skill,Histogram as Table or Graph,2
+S1_original,train,skill,Surface Area Rectangular Prism,2
+S1_original,train,skill,Algebraic Solving,2
+S1_original,train,skill,Solving for a variable,2
+S1_original,train,skill,Pattern Finding,2
+S1_original,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S1_original,train,skill,Volume Cylinder,2
+S1_original,train,skill,Volume Rectangular Prism,2
+S1_original,train,skill,Perimeter of a Polygon,2
+S1_original,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,2
+S1_original,train,skill,Division Fractions,2
+S1_original,train,skill,Absolute Value | Subtraction Whole Numbers,2
+S1_original,train,skill,Prime Number,2
+S1_original,train,skill,Mean | Table,2
+S1_original,train,skill,Mean | Stem and Leaf Plot,2
+S1_original,train,skill,Pattern Finding  | Write Linear Equation from Situation,2
+S1_original,train,skill,Estimation | Square Root,1
+S1_original,train,skill,Unit Conversion Within a System | Unit Rate,1
+S1_original,train,skill,Greatest Common Factor,1
+S1_original,train,skill,Number Line | Solving Inequalities,1
+S1_original,train,skill,Addition Whole Numbers,1
+S1_original,train,skill,Percent Of | Venn Diagram,1
+S1_original,train,skill,Ordering Fractions,1
+S1_original,train,skill,Write Linear Equation from Ordered Pairs,1
+S1_original,train,skill,Interior Angles Figures with More than 3 Sides | Interior Angles Triangle,1
+S1_original,train,skill,D.4.8-understanding-concept-of-probabilities,1
+S1_original,train,skill,Divisibility Rules,1
+S1_original,train,skill,Area Circle,1
+S1_original,train,skill,Exponents,1
+S1_original,train,skill,Median,1
+S1_original,train,skill,Mode | Stem and Leaf Plot,1
+S1_original,train,skill,Reflection,1
+S1_original,train,skill,Ordering Integers,1
+S1_original,train,skill,Mean,1
+S1_original,train,skill,Range | Stem and Leaf Plot,1
+S1_original,train,skill,Rounding,1
+S1_original,train,skill,Multiplication and Division Positive Decimals,1
+S1_original,train,skill,Solving Systems of Linear Equations,1
+S1_original,train,skill,Range,1
+S1_original,train,skill,Absolute Value,1
+S1_original,train,skill,"Order of Operations +,-,/,* () positive reals",1
+S1_original,train,skill,Box and Whisker | Median,1
+S1_original,train,skill,Absolute Value | Addition Whole Numbers,1
+S1_original,train,skill,Probability of a Single Event,1
+S1_original,train,skill,Area Rectangle,1
+S1_original,train,skill,Finding Slope From Equation,1
+S1_original,train,skill,Calculations with Similar Figures | Effect of Changing Dimensions of a Shape Prportionally,1
+S1_original,train,skill,Circumference,1
+S1_original,train,skill,Least Common Multiple,1
+S1_original,train,skill,Addition and Subtraction Positive Decimals | Unit Conversion Within a System,1
+S1_original,train,answer_type,algebra,291
+S1_original,train,answer_type,fill_in_1,52
+S1_original,train,answer_type,choose_1,26
+S1_original,train,answer_type,choose_n,1
+S1_original,validation,skill,General Mathematics,12
+S1_original,validation,skill,Equation Solving Two or Fewer Steps,6
+S1_original,validation,skill,Proportion,3
+S1_original,validation,skill,Addition and Subtraction Integers,3
+S1_original,validation,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S1_original,validation,skill,Histogram as Table or Graph,3
+S1_original,validation,skill,Solving for a variable,2
+S1_original,validation,skill,Algebraic Solving,2
+S1_original,validation,skill,Multiplication and Division Integers,2
+S1_original,validation,skill,Finding Percents,2
+S1_original,validation,skill,Absolute Value | Addition Whole Numbers,2
+S1_original,validation,skill,Write Linear Equation from Graph,2
+S1_original,validation,skill,Addition Whole Numbers,1
+S1_original,validation,skill,Circle Graph | Equivalent Fractions,1
+S1_original,validation,skill,Prime Number,1
+S1_original,validation,skill,Volume Sphere,1
+S1_original,validation,skill,Area Circle,1
+S1_original,validation,skill,Reflection,1
+S1_original,validation,skill,Percent Of | Venn Diagram,1
+S1_original,validation,skill,Equation Solving More Than Two Steps,1
+S1_original,validation,skill,Probability of Two Distinct Events,1
+S1_original,validation,skill,Least Common Multiple,1
+S1_original,validation,skill,Order of Operations All,1
+S1_original,validation,skill,Multiplication Fractions,1
+S1_original,validation,skill,Surface Area Rectangular Prism,1
+S1_original,validation,skill,Unit Conversion Within a System,1
+S1_original,validation,skill,Multiplication and Division Positive Decimals,1
+S1_original,validation,skill,Exponents,1
+S1_original,validation,skill,Conversion of Fraction Decimals Percents,1
+S1_original,validation,skill,Circle Graph | Percent Of,1
+S1_original,validation,skill,Absolute Value,1
+S1_original,validation,skill,Counting Methods,1
+S1_original,validation,skill,Probability of a Single Event,1
+S1_original,validation,skill,Surface Area Cylinder,1
+S1_original,validation,skill,Scatter Plot,1
+S1_original,validation,skill,Range,1
+S1_original,validation,answer_type,algebra,49
+S1_original,validation,answer_type,choose_1,9
+S1_original,validation,answer_type,fill_in_1,8
+S1_original,test,skill,General Mathematics,21
+S1_original,test,skill,Equation Solving Two or Fewer Steps,5
+S1_original,test,skill,Addition and Subtraction Integers,4
+S1_original,test,skill,Conversion of Fraction Decimals Percents,3
+S1_original,test,skill,Addition and Subtraction Positive Decimals,3
+S1_original,test,skill,Divisibility Rules,2
+S1_original,test,skill,Volume Sphere,2
+S1_original,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S1_original,test,skill,Percent Of,2
+S1_original,test,skill,Addition and Subtraction Fractions,2
+S1_original,test,skill,Area Circle,1
+S1_original,test,skill,Finding Percents,1
+S1_original,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S1_original,test,skill,Solving for a variable,1
+S1_original,test,skill,Proportion,1
+S1_original,test,skill,Write Linear Equation from Situation,1
+S1_original,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S1_original,test,skill,Scientific Notation,1
+S1_original,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S1_original,test,skill,Range,1
+S1_original,test,skill,Box and Whisker | Range,1
+S1_original,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S1_original,test,skill,Division Fractions,1
+S1_original,test,skill,Ordering Positive Decimals,1
+S1_original,test,skill,Mean,1
+S1_original,test,skill,Multiplication Fractions,1
+S1_original,test,skill,Probability of a Single Event,1
+S1_original,test,skill,Pythagorean Theorem,1
+S1_original,test,answer_type,algebra,43
+S1_original,test,answer_type,fill_in_1,13
+S1_original,test,answer_type,choose_1,8
+S2_nan_filtered,train,skill,Equation Solving Two or Fewer Steps,29
+S2_nan_filtered,train,skill,Conversion of Fraction Decimals Percents,18
+S2_nan_filtered,train,skill,Write Linear Equation from Graph,13
+S2_nan_filtered,train,skill,Multiplication Fractions,11
+S2_nan_filtered,train,skill,Addition and Subtraction Integers,11
+S2_nan_filtered,train,skill,Equation Solving More Than Two Steps,9
+S2_nan_filtered,train,skill,Addition and Subtraction Fractions,7
+S2_nan_filtered,train,skill,Counting Methods | Probability of Two Distinct Events,7
+S2_nan_filtered,train,skill,Proportion,6
+S2_nan_filtered,train,skill,Probability of Two Distinct Events,6
+S2_nan_filtered,train,skill,Finding Percents,6
+S2_nan_filtered,train,skill,Circle Graph | Percent Of,6
+S2_nan_filtered,train,skill,Pattern Finding  | Subtraction Whole Numbers,6
+S2_nan_filtered,train,skill,Ordering Positive Decimals,6
+S2_nan_filtered,train,skill,Addition and Subtraction Positive Decimals,6
+S2_nan_filtered,train,skill,Order of Operations All,5
+S2_nan_filtered,train,skill,Multiplication and Division Integers,5
+S2_nan_filtered,train,skill,Square Root,4
+S2_nan_filtered,train,skill,Pythagorean Theorem,4
+S2_nan_filtered,train,skill,Venn Diagram,4
+S2_nan_filtered,train,skill,Scatter Plot,4
+S2_nan_filtered,train,skill,Median | Table,4
+S2_nan_filtered,train,skill,Calculations with Similar Figures,4
+S2_nan_filtered,train,skill,Ordering Integers | Ordering Real Numbers | Square Root,3
+S2_nan_filtered,train,skill,Area Trapezoid,3
+S2_nan_filtered,train,skill,Volume Sphere,3
+S2_nan_filtered,train,skill,Rotations,3
+S2_nan_filtered,train,skill,Unit Rate,3
+S2_nan_filtered,train,skill,Percent Of,3
+S2_nan_filtered,train,skill,Area Irregular Figure,3
+S2_nan_filtered,train,skill,Histogram as Table or Graph,2
+S2_nan_filtered,train,skill,Surface Area Rectangular Prism,2
+S2_nan_filtered,train,skill,Algebraic Solving,2
+S2_nan_filtered,train,skill,Solving for a variable,2
+S2_nan_filtered,train,skill,Pattern Finding,2
+S2_nan_filtered,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S2_nan_filtered,train,skill,Volume Cylinder,2
+S2_nan_filtered,train,skill,Volume Rectangular Prism,2
+S2_nan_filtered,train,skill,Perimeter of a Polygon,2
+S2_nan_filtered,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,2
+S2_nan_filtered,train,skill,Division Fractions,2
+S2_nan_filtered,train,skill,Absolute Value | Subtraction Whole Numbers,2
+S2_nan_filtered,train,skill,Prime Number,2
+S2_nan_filtered,train,skill,Mean | Table,2
+S2_nan_filtered,train,skill,Mean | Stem and Leaf Plot,2
+S2_nan_filtered,train,skill,Pattern Finding  | Write Linear Equation from Situation,2
+S2_nan_filtered,train,skill,Estimation | Square Root,1
+S2_nan_filtered,train,skill,Unit Conversion Within a System | Unit Rate,1
+S2_nan_filtered,train,skill,Greatest Common Factor,1
+S2_nan_filtered,train,skill,Number Line | Solving Inequalities,1
+S2_nan_filtered,train,skill,Addition Whole Numbers,1
+S2_nan_filtered,train,skill,Percent Of | Venn Diagram,1
+S2_nan_filtered,train,skill,Ordering Fractions,1
+S2_nan_filtered,train,skill,Write Linear Equation from Ordered Pairs,1
+S2_nan_filtered,train,skill,Interior Angles Figures with More than 3 Sides | Interior Angles Triangle,1
+S2_nan_filtered,train,skill,D.4.8-understanding-concept-of-probabilities,1
+S2_nan_filtered,train,skill,Divisibility Rules,1
+S2_nan_filtered,train,skill,Area Circle,1
+S2_nan_filtered,train,skill,Exponents,1
+S2_nan_filtered,train,skill,Median,1
+S2_nan_filtered,train,skill,Mode | Stem and Leaf Plot,1
+S2_nan_filtered,train,skill,Reflection,1
+S2_nan_filtered,train,skill,Ordering Integers,1
+S2_nan_filtered,train,skill,Mean,1
+S2_nan_filtered,train,skill,Range | Stem and Leaf Plot,1
+S2_nan_filtered,train,skill,Rounding,1
+S2_nan_filtered,train,skill,Multiplication and Division Positive Decimals,1
+S2_nan_filtered,train,skill,Solving Systems of Linear Equations,1
+S2_nan_filtered,train,skill,Range,1
+S2_nan_filtered,train,skill,Absolute Value,1
+S2_nan_filtered,train,skill,"Order of Operations +,-,/,* () positive reals",1
+S2_nan_filtered,train,skill,Box and Whisker | Median,1
+S2_nan_filtered,train,skill,Absolute Value | Addition Whole Numbers,1
+S2_nan_filtered,train,skill,Probability of a Single Event,1
+S2_nan_filtered,train,skill,Area Rectangle,1
+S2_nan_filtered,train,skill,Finding Slope From Equation,1
+S2_nan_filtered,train,skill,Calculations with Similar Figures | Effect of Changing Dimensions of a Shape Prportionally,1
+S2_nan_filtered,train,skill,Circumference,1
+S2_nan_filtered,train,skill,Least Common Multiple,1
+S2_nan_filtered,train,skill,Addition and Subtraction Positive Decimals | Unit Conversion Within a System,1
+S2_nan_filtered,train,answer_type,algebra,232
+S2_nan_filtered,train,answer_type,fill_in_1,20
+S2_nan_filtered,train,answer_type,choose_1,16
+S2_nan_filtered,validation,skill,Equation Solving Two or Fewer Steps,6
+S2_nan_filtered,validation,skill,Proportion,3
+S2_nan_filtered,validation,skill,Addition and Subtraction Integers,3
+S2_nan_filtered,validation,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S2_nan_filtered,validation,skill,Histogram as Table or Graph,3
+S2_nan_filtered,validation,skill,Solving for a variable,2
+S2_nan_filtered,validation,skill,Algebraic Solving,2
+S2_nan_filtered,validation,skill,Multiplication and Division Integers,2
+S2_nan_filtered,validation,skill,Finding Percents,2
+S2_nan_filtered,validation,skill,Absolute Value | Addition Whole Numbers,2
+S2_nan_filtered,validation,skill,Write Linear Equation from Graph,2
+S2_nan_filtered,validation,skill,Addition Whole Numbers,1
+S2_nan_filtered,validation,skill,Circle Graph | Equivalent Fractions,1
+S2_nan_filtered,validation,skill,Prime Number,1
+S2_nan_filtered,validation,skill,Volume Sphere,1
+S2_nan_filtered,validation,skill,Area Circle,1
+S2_nan_filtered,validation,skill,Reflection,1
+S2_nan_filtered,validation,skill,Percent Of | Venn Diagram,1
+S2_nan_filtered,validation,skill,Equation Solving More Than Two Steps,1
+S2_nan_filtered,validation,skill,Probability of Two Distinct Events,1
+S2_nan_filtered,validation,skill,Least Common Multiple,1
+S2_nan_filtered,validation,skill,Order of Operations All,1
+S2_nan_filtered,validation,skill,Multiplication Fractions,1
+S2_nan_filtered,validation,skill,Surface Area Rectangular Prism,1
+S2_nan_filtered,validation,skill,Unit Conversion Within a System,1
+S2_nan_filtered,validation,skill,Multiplication and Division Positive Decimals,1
+S2_nan_filtered,validation,skill,Exponents,1
+S2_nan_filtered,validation,skill,Conversion of Fraction Decimals Percents,1
+S2_nan_filtered,validation,skill,Circle Graph | Percent Of,1
+S2_nan_filtered,validation,skill,Absolute Value,1
+S2_nan_filtered,validation,skill,Counting Methods,1
+S2_nan_filtered,validation,skill,Probability of a Single Event,1
+S2_nan_filtered,validation,skill,Surface Area Cylinder,1
+S2_nan_filtered,validation,skill,Scatter Plot,1
+S2_nan_filtered,validation,skill,Range,1
+S2_nan_filtered,validation,answer_type,algebra,41
+S2_nan_filtered,validation,answer_type,fill_in_1,7
+S2_nan_filtered,validation,answer_type,choose_1,6
+S2_nan_filtered,test,skill,Equation Solving Two or Fewer Steps,5
+S2_nan_filtered,test,skill,Addition and Subtraction Integers,4
+S2_nan_filtered,test,skill,Conversion of Fraction Decimals Percents,3
+S2_nan_filtered,test,skill,Addition and Subtraction Positive Decimals,3
+S2_nan_filtered,test,skill,Divisibility Rules,2
+S2_nan_filtered,test,skill,Volume Sphere,2
+S2_nan_filtered,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S2_nan_filtered,test,skill,Percent Of,2
+S2_nan_filtered,test,skill,Addition and Subtraction Fractions,2
+S2_nan_filtered,test,skill,Area Circle,1
+S2_nan_filtered,test,skill,Finding Percents,1
+S2_nan_filtered,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S2_nan_filtered,test,skill,Solving for a variable,1
+S2_nan_filtered,test,skill,Proportion,1
+S2_nan_filtered,test,skill,Write Linear Equation from Situation,1
+S2_nan_filtered,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S2_nan_filtered,test,skill,Scientific Notation,1
+S2_nan_filtered,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S2_nan_filtered,test,skill,Range,1
+S2_nan_filtered,test,skill,Box and Whisker | Range,1
+S2_nan_filtered,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S2_nan_filtered,test,skill,Division Fractions,1
+S2_nan_filtered,test,skill,Ordering Positive Decimals,1
+S2_nan_filtered,test,skill,Mean,1
+S2_nan_filtered,test,skill,Multiplication Fractions,1
+S2_nan_filtered,test,skill,Probability of a Single Event,1
+S2_nan_filtered,test,skill,Pythagorean Theorem,1
+S2_nan_filtered,test,answer_type,algebra,36
+S2_nan_filtered,test,answer_type,choose_1,4
+S2_nan_filtered,test,answer_type,fill_in_1,3
+S3_problem_disjoint,train,skill,General Mathematics,87
+S3_problem_disjoint,train,skill,Equation Solving Two or Fewer Steps,29
+S3_problem_disjoint,train,skill,Conversion of Fraction Decimals Percents,15
+S3_problem_disjoint,train,skill,Write Linear Equation from Graph,13
+S3_problem_disjoint,train,skill,Addition and Subtraction Integers,11
+S3_problem_disjoint,train,skill,Multiplication Fractions,10
+S3_problem_disjoint,train,skill,Equation Solving More Than Two Steps,9
+S3_problem_disjoint,train,skill,Proportion,6
+S3_problem_disjoint,train,skill,Probability of Two Distinct Events,6
+S3_problem_disjoint,train,skill,Addition and Subtraction Fractions,6
+S3_problem_disjoint,train,skill,Ordering Positive Decimals,6
+S3_problem_disjoint,train,skill,Counting Methods | Probability of Two Distinct Events,6
+S3_problem_disjoint,train,skill,Order of Operations All,5
+S3_problem_disjoint,train,skill,Circle Graph | Percent Of,5
+S3_problem_disjoint,train,skill,Pattern Finding  | Subtraction Whole Numbers,5
+S3_problem_disjoint,train,skill,Multiplication and Division Integers,5
+S3_problem_disjoint,train,skill,Addition and Subtraction Positive Decimals,5
+S3_problem_disjoint,train,skill,Finding Percents,4
+S3_problem_disjoint,train,skill,Venn Diagram,4
+S3_problem_disjoint,train,skill,Median | Table,4
+S3_problem_disjoint,train,skill,Calculations with Similar Figures,4
+S3_problem_disjoint,train,skill,Square Root,3
+S3_problem_disjoint,train,skill,Pythagorean Theorem,3
+S3_problem_disjoint,train,skill,Area Trapezoid,3
+S3_problem_disjoint,train,skill,Volume Sphere,3
+S3_problem_disjoint,train,skill,Rotations,3
+S3_problem_disjoint,train,skill,Unit Rate,3
+S3_problem_disjoint,train,skill,Percent Of,3
+S3_problem_disjoint,train,skill,Area Irregular Figure,3
+S3_problem_disjoint,train,skill,Ordering Integers | Ordering Real Numbers | Square Root,2
+S3_problem_disjoint,train,skill,Histogram as Table or Graph,2
+S3_problem_disjoint,train,skill,Surface Area Rectangular Prism,2
+S3_problem_disjoint,train,skill,Algebraic Solving,2
+S3_problem_disjoint,train,skill,Solving for a variable,2
+S3_problem_disjoint,train,skill,Pattern Finding,2
+S3_problem_disjoint,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S3_problem_disjoint,train,skill,Volume Cylinder,2
+S3_problem_disjoint,train,skill,Volume Rectangular Prism,2
+S3_problem_disjoint,train,skill,Perimeter of a Polygon,2
+S3_problem_disjoint,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,2
+S3_problem_disjoint,train,skill,Division Fractions,2
+S3_problem_disjoint,train,skill,Absolute Value | Subtraction Whole Numbers,2
+S3_problem_disjoint,train,skill,Prime Number,2
+S3_problem_disjoint,train,skill,Mean | Table,2
+S3_problem_disjoint,train,skill,Mean | Stem and Leaf Plot,2
+S3_problem_disjoint,train,skill,Pattern Finding  | Write Linear Equation from Situation,2
+S3_problem_disjoint,train,skill,Estimation | Square Root,1
+S3_problem_disjoint,train,skill,Unit Conversion Within a System | Unit Rate,1
+S3_problem_disjoint,train,skill,Greatest Common Factor,1
+S3_problem_disjoint,train,skill,Number Line | Solving Inequalities,1
+S3_problem_disjoint,train,skill,Addition Whole Numbers,1
+S3_problem_disjoint,train,skill,Percent Of | Venn Diagram,1
+S3_problem_disjoint,train,skill,Ordering Fractions,1
+S3_problem_disjoint,train,skill,Write Linear Equation from Ordered Pairs,1
+S3_problem_disjoint,train,skill,Interior Angles Figures with More than 3 Sides | Interior Angles Triangle,1
+S3_problem_disjoint,train,skill,D.4.8-understanding-concept-of-probabilities,1
+S3_problem_disjoint,train,skill,Divisibility Rules,1
+S3_problem_disjoint,train,skill,Area Circle,1
+S3_problem_disjoint,train,skill,Exponents,1
+S3_problem_disjoint,train,skill,Median,1
+S3_problem_disjoint,train,skill,Mode | Stem and Leaf Plot,1
+S3_problem_disjoint,train,skill,Reflection,1
+S3_problem_disjoint,train,skill,Ordering Integers,1
+S3_problem_disjoint,train,skill,Mean,1
+S3_problem_disjoint,train,skill,Range | Stem and Leaf Plot,1
+S3_problem_disjoint,train,skill,Rounding,1
+S3_problem_disjoint,train,skill,Multiplication and Division Positive Decimals,1
+S3_problem_disjoint,train,skill,Solving Systems of Linear Equations,1
+S3_problem_disjoint,train,skill,Range,1
+S3_problem_disjoint,train,skill,Absolute Value,1
+S3_problem_disjoint,train,skill,"Order of Operations +,-,/,* () positive reals",1
+S3_problem_disjoint,train,skill,Box and Whisker | Median,1
+S3_problem_disjoint,train,skill,Absolute Value | Addition Whole Numbers,1
+S3_problem_disjoint,train,skill,Probability of a Single Event,1
+S3_problem_disjoint,train,skill,Area Rectangle,1
+S3_problem_disjoint,train,skill,Finding Slope From Equation,1
+S3_problem_disjoint,train,skill,Calculations with Similar Figures | Effect of Changing Dimensions of a Shape Prportionally,1
+S3_problem_disjoint,train,skill,Circumference,1
+S3_problem_disjoint,train,skill,Least Common Multiple,1
+S3_problem_disjoint,train,skill,Addition and Subtraction Positive Decimals | Unit Conversion Within a System,1
+S3_problem_disjoint,train,answer_type,algebra,268
+S3_problem_disjoint,train,answer_type,fill_in_1,47
+S3_problem_disjoint,train,answer_type,choose_1,22
+S3_problem_disjoint,validation,skill,General Mathematics,12
+S3_problem_disjoint,validation,skill,Equation Solving Two or Fewer Steps,6
+S3_problem_disjoint,validation,skill,Proportion,3
+S3_problem_disjoint,validation,skill,Addition and Subtraction Integers,3
+S3_problem_disjoint,validation,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S3_problem_disjoint,validation,skill,Histogram as Table or Graph,3
+S3_problem_disjoint,validation,skill,Solving for a variable,2
+S3_problem_disjoint,validation,skill,Algebraic Solving,2
+S3_problem_disjoint,validation,skill,Multiplication and Division Integers,2
+S3_problem_disjoint,validation,skill,Finding Percents,2
+S3_problem_disjoint,validation,skill,Absolute Value | Addition Whole Numbers,2
+S3_problem_disjoint,validation,skill,Write Linear Equation from Graph,2
+S3_problem_disjoint,validation,skill,Addition Whole Numbers,1
+S3_problem_disjoint,validation,skill,Circle Graph | Equivalent Fractions,1
+S3_problem_disjoint,validation,skill,Prime Number,1
+S3_problem_disjoint,validation,skill,Area Circle,1
+S3_problem_disjoint,validation,skill,Reflection,1
+S3_problem_disjoint,validation,skill,Percent Of | Venn Diagram,1
+S3_problem_disjoint,validation,skill,Equation Solving More Than Two Steps,1
+S3_problem_disjoint,validation,skill,Probability of Two Distinct Events,1
+S3_problem_disjoint,validation,skill,Least Common Multiple,1
+S3_problem_disjoint,validation,skill,Order of Operations All,1
+S3_problem_disjoint,validation,skill,Multiplication Fractions,1
+S3_problem_disjoint,validation,skill,Surface Area Rectangular Prism,1
+S3_problem_disjoint,validation,skill,Unit Conversion Within a System,1
+S3_problem_disjoint,validation,skill,Multiplication and Division Positive Decimals,1
+S3_problem_disjoint,validation,skill,Exponents,1
+S3_problem_disjoint,validation,skill,Conversion of Fraction Decimals Percents,1
+S3_problem_disjoint,validation,skill,Circle Graph | Percent Of,1
+S3_problem_disjoint,validation,skill,Absolute Value,1
+S3_problem_disjoint,validation,skill,Counting Methods,1
+S3_problem_disjoint,validation,skill,Probability of a Single Event,1
+S3_problem_disjoint,validation,skill,Surface Area Cylinder,1
+S3_problem_disjoint,validation,skill,Scatter Plot,1
+S3_problem_disjoint,validation,skill,Range,1
+S3_problem_disjoint,validation,answer_type,algebra,48
+S3_problem_disjoint,validation,answer_type,choose_1,9
+S3_problem_disjoint,validation,answer_type,fill_in_1,8
+S3_problem_disjoint,test,skill,General Mathematics,21
+S3_problem_disjoint,test,skill,Equation Solving Two or Fewer Steps,5
+S3_problem_disjoint,test,skill,Addition and Subtraction Integers,4
+S3_problem_disjoint,test,skill,Conversion of Fraction Decimals Percents,3
+S3_problem_disjoint,test,skill,Addition and Subtraction Positive Decimals,3
+S3_problem_disjoint,test,skill,Divisibility Rules,2
+S3_problem_disjoint,test,skill,Volume Sphere,2
+S3_problem_disjoint,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S3_problem_disjoint,test,skill,Percent Of,2
+S3_problem_disjoint,test,skill,Addition and Subtraction Fractions,2
+S3_problem_disjoint,test,skill,Area Circle,1
+S3_problem_disjoint,test,skill,Finding Percents,1
+S3_problem_disjoint,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S3_problem_disjoint,test,skill,Solving for a variable,1
+S3_problem_disjoint,test,skill,Proportion,1
+S3_problem_disjoint,test,skill,Write Linear Equation from Situation,1
+S3_problem_disjoint,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S3_problem_disjoint,test,skill,Scientific Notation,1
+S3_problem_disjoint,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S3_problem_disjoint,test,skill,Range,1
+S3_problem_disjoint,test,skill,Box and Whisker | Range,1
+S3_problem_disjoint,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S3_problem_disjoint,test,skill,Division Fractions,1
+S3_problem_disjoint,test,skill,Ordering Positive Decimals,1
+S3_problem_disjoint,test,skill,Mean,1
+S3_problem_disjoint,test,skill,Multiplication Fractions,1
+S3_problem_disjoint,test,skill,Probability of a Single Event,1
+S3_problem_disjoint,test,skill,Pythagorean Theorem,1
+S3_problem_disjoint,test,answer_type,algebra,43
+S3_problem_disjoint,test,answer_type,fill_in_1,13
+S3_problem_disjoint,test,answer_type,choose_1,8
+S4_reference_disjoint,train,skill,Equation Solving Two or Fewer Steps,13
+S4_reference_disjoint,train,skill,Equation Solving More Than Two Steps,8
+S4_reference_disjoint,train,skill,Circle Graph | Percent Of,5
+S4_reference_disjoint,train,skill,Finding Percents,4
+S4_reference_disjoint,train,skill,Venn Diagram,4
+S4_reference_disjoint,train,skill,Median | Table,4
+S4_reference_disjoint,train,skill,Area Trapezoid,3
+S4_reference_disjoint,train,skill,Rotations,3
+S4_reference_disjoint,train,skill,Unit Rate,3
+S4_reference_disjoint,train,skill,Percent Of,3
+S4_reference_disjoint,train,skill,Area Irregular Figure,3
+S4_reference_disjoint,train,skill,Algebraic Solving,2
+S4_reference_disjoint,train,skill,Volume Cylinder,2
+S4_reference_disjoint,train,skill,Volume Rectangular Prism,2
+S4_reference_disjoint,train,skill,Perimeter of a Polygon,2
+S4_reference_disjoint,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,2
+S4_reference_disjoint,train,skill,Mean | Table,2
+S4_reference_disjoint,train,skill,Mean | Stem and Leaf Plot,2
+S4_reference_disjoint,train,skill,Unit Conversion Within a System | Unit Rate,1
+S4_reference_disjoint,train,skill,Greatest Common Factor,1
+S4_reference_disjoint,train,skill,Number Line | Solving Inequalities,1
+S4_reference_disjoint,train,skill,Percent Of | Venn Diagram,1
+S4_reference_disjoint,train,skill,Ordering Fractions,1
+S4_reference_disjoint,train,skill,Write Linear Equation from Ordered Pairs,1
+S4_reference_disjoint,train,skill,Interior Angles Figures with More than 3 Sides | Interior Angles Triangle,1
+S4_reference_disjoint,train,skill,Median,1
+S4_reference_disjoint,train,skill,Mode | Stem and Leaf Plot,1
+S4_reference_disjoint,train,skill,Ordering Integers,1
+S4_reference_disjoint,train,skill,Range | Stem and Leaf Plot,1
+S4_reference_disjoint,train,skill,Rounding,1
+S4_reference_disjoint,train,skill,Solving Systems of Linear Equations,1
+S4_reference_disjoint,train,skill,Box and Whisker | Median,1
+S4_reference_disjoint,train,skill,Area Rectangle,1
+S4_reference_disjoint,train,skill,Finding Slope From Equation,1
+S4_reference_disjoint,train,skill,Circumference,1
+S4_reference_disjoint,train,skill,Solving for a variable,1
+S4_reference_disjoint,train,answer_type,algebra,75
+S4_reference_disjoint,train,answer_type,fill_in_1,6
+S4_reference_disjoint,train,answer_type,choose_1,4
+S4_reference_disjoint,validation,skill,Equation Solving Two or Fewer Steps,4
+S4_reference_disjoint,validation,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S4_reference_disjoint,validation,skill,Histogram as Table or Graph,3
+S4_reference_disjoint,validation,skill,Algebraic Solving,2
+S4_reference_disjoint,validation,skill,Multiplication and Division Integers,2
+S4_reference_disjoint,validation,skill,Finding Percents,2
+S4_reference_disjoint,validation,skill,Write Linear Equation from Graph,2
+S4_reference_disjoint,validation,skill,Addition Whole Numbers,1
+S4_reference_disjoint,validation,skill,Circle Graph | Equivalent Fractions,1
+S4_reference_disjoint,validation,skill,Prime Number,1
+S4_reference_disjoint,validation,skill,Solving for a variable,1
+S4_reference_disjoint,validation,skill,Reflection,1
+S4_reference_disjoint,validation,skill,Percent Of | Venn Diagram,1
+S4_reference_disjoint,validation,skill,Equation Solving More Than Two Steps,1
+S4_reference_disjoint,validation,skill,Least Common Multiple,1
+S4_reference_disjoint,validation,skill,Surface Area Rectangular Prism,1
+S4_reference_disjoint,validation,skill,Unit Conversion Within a System,1
+S4_reference_disjoint,validation,skill,Exponents,1
+S4_reference_disjoint,validation,skill,Circle Graph | Percent Of,1
+S4_reference_disjoint,validation,skill,Surface Area Cylinder,1
+S4_reference_disjoint,validation,skill,Scatter Plot,1
+S4_reference_disjoint,validation,answer_type,algebra,24
+S4_reference_disjoint,validation,answer_type,fill_in_1,6
+S4_reference_disjoint,validation,answer_type,choose_1,2
+S4_reference_disjoint,test,skill,General Mathematics,21
+S4_reference_disjoint,test,skill,Equation Solving Two or Fewer Steps,5
+S4_reference_disjoint,test,skill,Addition and Subtraction Integers,4
+S4_reference_disjoint,test,skill,Conversion of Fraction Decimals Percents,3
+S4_reference_disjoint,test,skill,Addition and Subtraction Positive Decimals,3
+S4_reference_disjoint,test,skill,Divisibility Rules,2
+S4_reference_disjoint,test,skill,Volume Sphere,2
+S4_reference_disjoint,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S4_reference_disjoint,test,skill,Percent Of,2
+S4_reference_disjoint,test,skill,Addition and Subtraction Fractions,2
+S4_reference_disjoint,test,skill,Area Circle,1
+S4_reference_disjoint,test,skill,Finding Percents,1
+S4_reference_disjoint,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S4_reference_disjoint,test,skill,Solving for a variable,1
+S4_reference_disjoint,test,skill,Proportion,1
+S4_reference_disjoint,test,skill,Write Linear Equation from Situation,1
+S4_reference_disjoint,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S4_reference_disjoint,test,skill,Scientific Notation,1
+S4_reference_disjoint,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S4_reference_disjoint,test,skill,Range,1
+S4_reference_disjoint,test,skill,Box and Whisker | Range,1
+S4_reference_disjoint,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S4_reference_disjoint,test,skill,Division Fractions,1
+S4_reference_disjoint,test,skill,Ordering Positive Decimals,1
+S4_reference_disjoint,test,skill,Mean,1
+S4_reference_disjoint,test,skill,Multiplication Fractions,1
+S4_reference_disjoint,test,skill,Probability of a Single Event,1
+S4_reference_disjoint,test,skill,Pythagorean Theorem,1
+S4_reference_disjoint,test,answer_type,algebra,43
+S4_reference_disjoint,test,answer_type,fill_in_1,13
+S4_reference_disjoint,test,answer_type,choose_1,8
+S2_nan_filtered_control_42,train,skill,General Mathematics,77
+S2_nan_filtered_control_42,train,skill,Equation Solving Two or Fewer Steps,23
+S2_nan_filtered_control_42,train,skill,Conversion of Fraction Decimals Percents,10
+S2_nan_filtered_control_42,train,skill,Write Linear Equation from Graph,10
+S2_nan_filtered_control_42,train,skill,Addition and Subtraction Integers,8
+S2_nan_filtered_control_42,train,skill,Counting Methods | Probability of Two Distinct Events,7
+S2_nan_filtered_control_42,train,skill,Multiplication Fractions,6
+S2_nan_filtered_control_42,train,skill,Order of Operations All,5
+S2_nan_filtered_control_42,train,skill,Equation Solving More Than Two Steps,5
+S2_nan_filtered_control_42,train,skill,Ordering Positive Decimals,5
+S2_nan_filtered_control_42,train,skill,Finding Percents,5
+S2_nan_filtered_control_42,train,skill,Probability of Two Distinct Events,5
+S2_nan_filtered_control_42,train,skill,Addition and Subtraction Positive Decimals,5
+S2_nan_filtered_control_42,train,skill,Square Root,4
+S2_nan_filtered_control_42,train,skill,Proportion,4
+S2_nan_filtered_control_42,train,skill,Median | Table,4
+S2_nan_filtered_control_42,train,skill,Circle Graph | Percent Of,4
+S2_nan_filtered_control_42,train,skill,Ordering Integers | Ordering Real Numbers | Square Root,3
+S2_nan_filtered_control_42,train,skill,Pythagorean Theorem,3
+S2_nan_filtered_control_42,train,skill,Scatter Plot,3
+S2_nan_filtered_control_42,train,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S2_nan_filtered_control_42,train,skill,Venn Diagram,3
+S2_nan_filtered_control_42,train,skill,Percent Of,3
+S2_nan_filtered_control_42,train,skill,Area Irregular Figure,3
+S2_nan_filtered_control_42,train,skill,Volume Sphere,2
+S2_nan_filtered_control_42,train,skill,Algebraic Solving,2
+S2_nan_filtered_control_42,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S2_nan_filtered_control_42,train,skill,Volume Cylinder,2
+S2_nan_filtered_control_42,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,2
+S2_nan_filtered_control_42,train,skill,Absolute Value | Subtraction Whole Numbers,2
+S2_nan_filtered_control_42,train,skill,Prime Number,2
+S2_nan_filtered_control_42,train,skill,Addition and Subtraction Fractions,2
+S2_nan_filtered_control_42,train,skill,Pattern Finding  | Write Linear Equation from Situation,2
+S2_nan_filtered_control_42,train,skill,Calculations with Similar Figures,2
+S2_nan_filtered_control_42,train,skill,Multiplication and Division Integers,2
+S2_nan_filtered_control_42,train,skill,Estimation | Square Root,1
+S2_nan_filtered_control_42,train,skill,Histogram as Table or Graph,1
+S2_nan_filtered_control_42,train,skill,Surface Area Rectangular Prism,1
+S2_nan_filtered_control_42,train,skill,Unit Conversion Within a System | Unit Rate,1
+S2_nan_filtered_control_42,train,skill,Greatest Common Factor,1
+S2_nan_filtered_control_42,train,skill,Solving for a variable,1
+S2_nan_filtered_control_42,train,skill,Pattern Finding,1
+S2_nan_filtered_control_42,train,skill,Ordering Fractions,1
+S2_nan_filtered_control_42,train,skill,Write Linear Equation from Ordered Pairs,1
+S2_nan_filtered_control_42,train,skill,Volume Rectangular Prism,1
+S2_nan_filtered_control_42,train,skill,Perimeter of a Polygon,1
+S2_nan_filtered_control_42,train,skill,Interior Angles Figures with More than 3 Sides | Interior Angles Triangle,1
+S2_nan_filtered_control_42,train,skill,D.4.8-understanding-concept-of-probabilities,1
+S2_nan_filtered_control_42,train,skill,Divisibility Rules,1
+S2_nan_filtered_control_42,train,skill,Unit Rate,1
+S2_nan_filtered_control_42,train,skill,Area Circle,1
+S2_nan_filtered_control_42,train,skill,Exponents,1
+S2_nan_filtered_control_42,train,skill,Median,1
+S2_nan_filtered_control_42,train,skill,Reflection,1
+S2_nan_filtered_control_42,train,skill,Ordering Integers,1
+S2_nan_filtered_control_42,train,skill,Mean | Stem and Leaf Plot,1
+S2_nan_filtered_control_42,train,skill,Mean,1
+S2_nan_filtered_control_42,train,skill,Range | Stem and Leaf Plot,1
+S2_nan_filtered_control_42,train,skill,Multiplication and Division Positive Decimals,1
+S2_nan_filtered_control_42,train,skill,Solving Systems of Linear Equations,1
+S2_nan_filtered_control_42,train,skill,Range,1
+S2_nan_filtered_control_42,train,skill,Absolute Value,1
+S2_nan_filtered_control_42,train,skill,Mean | Table,1
+S2_nan_filtered_control_42,train,skill,"Order of Operations +,-,/,* () positive reals",1
+S2_nan_filtered_control_42,train,skill,Box and Whisker | Median,1
+S2_nan_filtered_control_42,train,skill,Rotations,1
+S2_nan_filtered_control_42,train,skill,Absolute Value | Addition Whole Numbers,1
+S2_nan_filtered_control_42,train,skill,Probability of a Single Event,1
+S2_nan_filtered_control_42,train,skill,Area Rectangle,1
+S2_nan_filtered_control_42,train,skill,Finding Slope From Equation,1
+S2_nan_filtered_control_42,train,skill,Circumference,1
+S2_nan_filtered_control_42,train,skill,Area Trapezoid,1
+S2_nan_filtered_control_42,train,skill,Addition and Subtraction Positive Decimals | Unit Conversion Within a System,1
+S2_nan_filtered_control_42,train,answer_type,algebra,206
+S2_nan_filtered_control_42,train,answer_type,fill_in_1,40
+S2_nan_filtered_control_42,train,answer_type,choose_1,21
+S2_nan_filtered_control_42,train,answer_type,choose_n,1
+S2_nan_filtered_control_42,validation,skill,General Mathematics,11
+S2_nan_filtered_control_42,validation,skill,Equation Solving Two or Fewer Steps,5
+S2_nan_filtered_control_42,validation,skill,Proportion,3
+S2_nan_filtered_control_42,validation,skill,Addition and Subtraction Integers,3
+S2_nan_filtered_control_42,validation,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S2_nan_filtered_control_42,validation,skill,Algebraic Solving,2
+S2_nan_filtered_control_42,validation,skill,Multiplication and Division Integers,2
+S2_nan_filtered_control_42,validation,skill,Finding Percents,2
+S2_nan_filtered_control_42,validation,skill,Absolute Value | Addition Whole Numbers,2
+S2_nan_filtered_control_42,validation,skill,Write Linear Equation from Graph,2
+S2_nan_filtered_control_42,validation,skill,Addition Whole Numbers,1
+S2_nan_filtered_control_42,validation,skill,Circle Graph | Equivalent Fractions,1
+S2_nan_filtered_control_42,validation,skill,Prime Number,1
+S2_nan_filtered_control_42,validation,skill,Area Circle,1
+S2_nan_filtered_control_42,validation,skill,Percent Of | Venn Diagram,1
+S2_nan_filtered_control_42,validation,skill,Equation Solving More Than Two Steps,1
+S2_nan_filtered_control_42,validation,skill,Probability of Two Distinct Events,1
+S2_nan_filtered_control_42,validation,skill,Least Common Multiple,1
+S2_nan_filtered_control_42,validation,skill,Order of Operations All,1
+S2_nan_filtered_control_42,validation,skill,Multiplication Fractions,1
+S2_nan_filtered_control_42,validation,skill,Surface Area Rectangular Prism,1
+S2_nan_filtered_control_42,validation,skill,Unit Conversion Within a System,1
+S2_nan_filtered_control_42,validation,skill,Conversion of Fraction Decimals Percents,1
+S2_nan_filtered_control_42,validation,skill,Circle Graph | Percent Of,1
+S2_nan_filtered_control_42,validation,skill,Absolute Value,1
+S2_nan_filtered_control_42,validation,skill,Probability of a Single Event,1
+S2_nan_filtered_control_42,validation,skill,Range,1
+S2_nan_filtered_control_42,validation,skill,Histogram as Table or Graph,1
+S2_nan_filtered_control_42,validation,skill,Solving for a variable,1
+S2_nan_filtered_control_42,validation,answer_type,algebra,40
+S2_nan_filtered_control_42,validation,answer_type,choose_1,9
+S2_nan_filtered_control_42,validation,answer_type,fill_in_1,5
+S2_nan_filtered_control_42,test,skill,Equation Solving Two or Fewer Steps,5
+S2_nan_filtered_control_42,test,skill,Addition and Subtraction Integers,4
+S2_nan_filtered_control_42,test,skill,Conversion of Fraction Decimals Percents,3
+S2_nan_filtered_control_42,test,skill,Addition and Subtraction Positive Decimals,3
+S2_nan_filtered_control_42,test,skill,Divisibility Rules,2
+S2_nan_filtered_control_42,test,skill,Volume Sphere,2
+S2_nan_filtered_control_42,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S2_nan_filtered_control_42,test,skill,Percent Of,2
+S2_nan_filtered_control_42,test,skill,Addition and Subtraction Fractions,2
+S2_nan_filtered_control_42,test,skill,Area Circle,1
+S2_nan_filtered_control_42,test,skill,Finding Percents,1
+S2_nan_filtered_control_42,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S2_nan_filtered_control_42,test,skill,Solving for a variable,1
+S2_nan_filtered_control_42,test,skill,Proportion,1
+S2_nan_filtered_control_42,test,skill,Write Linear Equation from Situation,1
+S2_nan_filtered_control_42,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S2_nan_filtered_control_42,test,skill,Scientific Notation,1
+S2_nan_filtered_control_42,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S2_nan_filtered_control_42,test,skill,Range,1
+S2_nan_filtered_control_42,test,skill,Box and Whisker | Range,1
+S2_nan_filtered_control_42,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S2_nan_filtered_control_42,test,skill,Division Fractions,1
+S2_nan_filtered_control_42,test,skill,Ordering Positive Decimals,1
+S2_nan_filtered_control_42,test,skill,Mean,1
+S2_nan_filtered_control_42,test,skill,Multiplication Fractions,1
+S2_nan_filtered_control_42,test,skill,Probability of a Single Event,1
+S2_nan_filtered_control_42,test,skill,Pythagorean Theorem,1
+S2_nan_filtered_control_42,test,answer_type,algebra,36
+S2_nan_filtered_control_42,test,answer_type,choose_1,4
+S2_nan_filtered_control_42,test,answer_type,fill_in_1,3
+S2_nan_filtered_control_43,train,skill,General Mathematics,83
+S2_nan_filtered_control_43,train,skill,Equation Solving Two or Fewer Steps,20
+S2_nan_filtered_control_43,train,skill,Conversion of Fraction Decimals Percents,12
+S2_nan_filtered_control_43,train,skill,Write Linear Equation from Graph,11
+S2_nan_filtered_control_43,train,skill,Addition and Subtraction Integers,10
+S2_nan_filtered_control_43,train,skill,Proportion,6
+S2_nan_filtered_control_43,train,skill,Multiplication Fractions,6
+S2_nan_filtered_control_43,train,skill,Pattern Finding  | Subtraction Whole Numbers,5
+S2_nan_filtered_control_43,train,skill,Median | Table,4
+S2_nan_filtered_control_43,train,skill,Circle Graph | Percent Of,4
+S2_nan_filtered_control_43,train,skill,Ordering Positive Decimals,4
+S2_nan_filtered_control_43,train,skill,Addition and Subtraction Positive Decimals,4
+S2_nan_filtered_control_43,train,skill,Square Root,3
+S2_nan_filtered_control_43,train,skill,Area Trapezoid,3
+S2_nan_filtered_control_43,train,skill,Finding Percents,3
+S2_nan_filtered_control_43,train,skill,Order of Operations All,3
+S2_nan_filtered_control_43,train,skill,Venn Diagram,3
+S2_nan_filtered_control_43,train,skill,Equation Solving More Than Two Steps,3
+S2_nan_filtered_control_43,train,skill,Unit Rate,3
+S2_nan_filtered_control_43,train,skill,Counting Methods | Probability of Two Distinct Events,3
+S2_nan_filtered_control_43,train,skill,Scatter Plot,3
+S2_nan_filtered_control_43,train,skill,Addition and Subtraction Fractions,3
+S2_nan_filtered_control_43,train,skill,Percent Of,3
+S2_nan_filtered_control_43,train,skill,Multiplication and Division Integers,3
+S2_nan_filtered_control_43,train,skill,Area Irregular Figure,3
+S2_nan_filtered_control_43,train,skill,Histogram as Table or Graph,2
+S2_nan_filtered_control_43,train,skill,Pythagorean Theorem,2
+S2_nan_filtered_control_43,train,skill,Surface Area Rectangular Prism,2
+S2_nan_filtered_control_43,train,skill,Volume Sphere,2
+S2_nan_filtered_control_43,train,skill,Rotations,2
+S2_nan_filtered_control_43,train,skill,Algebraic Solving,2
+S2_nan_filtered_control_43,train,skill,Solving for a variable,2
+S2_nan_filtered_control_43,train,skill,Pattern Finding,2
+S2_nan_filtered_control_43,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S2_nan_filtered_control_43,train,skill,Ordering Integers | Ordering Real Numbers | Square Root,2
+S2_nan_filtered_control_43,train,skill,Volume Cylinder,2
+S2_nan_filtered_control_43,train,skill,Volume Rectangular Prism,2
+S2_nan_filtered_control_43,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,2
+S2_nan_filtered_control_43,train,skill,Prime Number,2
+S2_nan_filtered_control_43,train,skill,Mean | Table,2
+S2_nan_filtered_control_43,train,skill,Probability of Two Distinct Events,2
+S2_nan_filtered_control_43,train,skill,Pattern Finding  | Write Linear Equation from Situation,2
+S2_nan_filtered_control_43,train,skill,Estimation | Square Root,1
+S2_nan_filtered_control_43,train,skill,Unit Conversion Within a System | Unit Rate,1
+S2_nan_filtered_control_43,train,skill,Greatest Common Factor,1
+S2_nan_filtered_control_43,train,skill,Number Line | Solving Inequalities,1
+S2_nan_filtered_control_43,train,skill,Percent Of | Venn Diagram,1
+S2_nan_filtered_control_43,train,skill,Write Linear Equation from Ordered Pairs,1
+S2_nan_filtered_control_43,train,skill,Perimeter of a Polygon,1
+S2_nan_filtered_control_43,train,skill,Interior Angles Figures with More than 3 Sides | Interior Angles Triangle,1
+S2_nan_filtered_control_43,train,skill,Division Fractions,1
+S2_nan_filtered_control_43,train,skill,D.4.8-understanding-concept-of-probabilities,1
+S2_nan_filtered_control_43,train,skill,Divisibility Rules,1
+S2_nan_filtered_control_43,train,skill,Area Circle,1
+S2_nan_filtered_control_43,train,skill,Exponents,1
+S2_nan_filtered_control_43,train,skill,Median,1
+S2_nan_filtered_control_43,train,skill,Mode | Stem and Leaf Plot,1
+S2_nan_filtered_control_43,train,skill,Ordering Integers,1
+S2_nan_filtered_control_43,train,skill,Mean,1
+S2_nan_filtered_control_43,train,skill,Range | Stem and Leaf Plot,1
+S2_nan_filtered_control_43,train,skill,Rounding,1
+S2_nan_filtered_control_43,train,skill,Multiplication and Division Positive Decimals,1
+S2_nan_filtered_control_43,train,skill,Solving Systems of Linear Equations,1
+S2_nan_filtered_control_43,train,skill,Mean | Stem and Leaf Plot,1
+S2_nan_filtered_control_43,train,skill,Range,1
+S2_nan_filtered_control_43,train,skill,Absolute Value | Addition Whole Numbers,1
+S2_nan_filtered_control_43,train,skill,Circumference,1
+S2_nan_filtered_control_43,train,skill,Calculations with Similar Figures,1
+S2_nan_filtered_control_43,train,answer_type,algebra,205
+S2_nan_filtered_control_43,train,answer_type,fill_in_1,43
+S2_nan_filtered_control_43,train,answer_type,choose_1,19
+S2_nan_filtered_control_43,train,answer_type,choose_n,1
+S2_nan_filtered_control_43,validation,skill,General Mathematics,10
+S2_nan_filtered_control_43,validation,skill,Equation Solving Two or Fewer Steps,4
+S2_nan_filtered_control_43,validation,skill,Addition and Subtraction Integers,3
+S2_nan_filtered_control_43,validation,skill,Histogram as Table or Graph,3
+S2_nan_filtered_control_43,validation,skill,Solving for a variable,2
+S2_nan_filtered_control_43,validation,skill,Algebraic Solving,2
+S2_nan_filtered_control_43,validation,skill,Proportion,2
+S2_nan_filtered_control_43,validation,skill,Pattern Finding  | Subtraction Whole Numbers,2
+S2_nan_filtered_control_43,validation,skill,Absolute Value | Addition Whole Numbers,2
+S2_nan_filtered_control_43,validation,skill,Write Linear Equation from Graph,2
+S2_nan_filtered_control_43,validation,skill,Addition Whole Numbers,1
+S2_nan_filtered_control_43,validation,skill,Circle Graph | Equivalent Fractions,1
+S2_nan_filtered_control_43,validation,skill,Prime Number,1
+S2_nan_filtered_control_43,validation,skill,Volume Sphere,1
+S2_nan_filtered_control_43,validation,skill,Reflection,1
+S2_nan_filtered_control_43,validation,skill,Percent Of | Venn Diagram,1
+S2_nan_filtered_control_43,validation,skill,Equation Solving More Than Two Steps,1
+S2_nan_filtered_control_43,validation,skill,Probability of Two Distinct Events,1
+S2_nan_filtered_control_43,validation,skill,Order of Operations All,1
+S2_nan_filtered_control_43,validation,skill,Multiplication Fractions,1
+S2_nan_filtered_control_43,validation,skill,Surface Area Rectangular Prism,1
+S2_nan_filtered_control_43,validation,skill,Unit Conversion Within a System,1
+S2_nan_filtered_control_43,validation,skill,Multiplication and Division Positive Decimals,1
+S2_nan_filtered_control_43,validation,skill,Exponents,1
+S2_nan_filtered_control_43,validation,skill,Conversion of Fraction Decimals Percents,1
+S2_nan_filtered_control_43,validation,skill,Circle Graph | Percent Of,1
+S2_nan_filtered_control_43,validation,skill,Absolute Value,1
+S2_nan_filtered_control_43,validation,skill,Probability of a Single Event,1
+S2_nan_filtered_control_43,validation,skill,Multiplication and Division Integers,1
+S2_nan_filtered_control_43,validation,skill,Surface Area Cylinder,1
+S2_nan_filtered_control_43,validation,skill,Scatter Plot,1
+S2_nan_filtered_control_43,validation,skill,Finding Percents,1
+S2_nan_filtered_control_43,validation,answer_type,algebra,40
+S2_nan_filtered_control_43,validation,answer_type,fill_in_1,8
+S2_nan_filtered_control_43,validation,answer_type,choose_1,6
+S2_nan_filtered_control_43,test,skill,Equation Solving Two or Fewer Steps,5
+S2_nan_filtered_control_43,test,skill,Addition and Subtraction Integers,4
+S2_nan_filtered_control_43,test,skill,Conversion of Fraction Decimals Percents,3
+S2_nan_filtered_control_43,test,skill,Addition and Subtraction Positive Decimals,3
+S2_nan_filtered_control_43,test,skill,Divisibility Rules,2
+S2_nan_filtered_control_43,test,skill,Volume Sphere,2
+S2_nan_filtered_control_43,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S2_nan_filtered_control_43,test,skill,Percent Of,2
+S2_nan_filtered_control_43,test,skill,Addition and Subtraction Fractions,2
+S2_nan_filtered_control_43,test,skill,Area Circle,1
+S2_nan_filtered_control_43,test,skill,Finding Percents,1
+S2_nan_filtered_control_43,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S2_nan_filtered_control_43,test,skill,Solving for a variable,1
+S2_nan_filtered_control_43,test,skill,Proportion,1
+S2_nan_filtered_control_43,test,skill,Write Linear Equation from Situation,1
+S2_nan_filtered_control_43,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S2_nan_filtered_control_43,test,skill,Scientific Notation,1
+S2_nan_filtered_control_43,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S2_nan_filtered_control_43,test,skill,Range,1
+S2_nan_filtered_control_43,test,skill,Box and Whisker | Range,1
+S2_nan_filtered_control_43,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S2_nan_filtered_control_43,test,skill,Division Fractions,1
+S2_nan_filtered_control_43,test,skill,Ordering Positive Decimals,1
+S2_nan_filtered_control_43,test,skill,Mean,1
+S2_nan_filtered_control_43,test,skill,Multiplication Fractions,1
+S2_nan_filtered_control_43,test,skill,Probability of a Single Event,1
+S2_nan_filtered_control_43,test,skill,Pythagorean Theorem,1
+S2_nan_filtered_control_43,test,answer_type,algebra,36
+S2_nan_filtered_control_43,test,answer_type,choose_1,4
+S2_nan_filtered_control_43,test,answer_type,fill_in_1,3
+S2_nan_filtered_control_44,train,skill,General Mathematics,77
+S2_nan_filtered_control_44,train,skill,Equation Solving Two or Fewer Steps,20
+S2_nan_filtered_control_44,train,skill,Conversion of Fraction Decimals Percents,10
+S2_nan_filtered_control_44,train,skill,Multiplication Fractions,9
+S2_nan_filtered_control_44,train,skill,Addition and Subtraction Integers,8
+S2_nan_filtered_control_44,train,skill,Write Linear Equation from Graph,7
+S2_nan_filtered_control_44,train,skill,Equation Solving More Than Two Steps,6
+S2_nan_filtered_control_44,train,skill,Addition and Subtraction Fractions,6
+S2_nan_filtered_control_44,train,skill,Ordering Positive Decimals,6
+S2_nan_filtered_control_44,train,skill,Finding Percents,5
+S2_nan_filtered_control_44,train,skill,Order of Operations All,5
+S2_nan_filtered_control_44,train,skill,Counting Methods | Probability of Two Distinct Events,5
+S2_nan_filtered_control_44,train,skill,Pythagorean Theorem,4
+S2_nan_filtered_control_44,train,skill,Proportion,4
+S2_nan_filtered_control_44,train,skill,Circle Graph | Percent Of,4
+S2_nan_filtered_control_44,train,skill,Pattern Finding  | Subtraction Whole Numbers,4
+S2_nan_filtered_control_44,train,skill,Multiplication and Division Integers,4
+S2_nan_filtered_control_44,train,skill,Probability of Two Distinct Events,4
+S2_nan_filtered_control_44,train,skill,Addition and Subtraction Positive Decimals,4
+S2_nan_filtered_control_44,train,skill,Scatter Plot,3
+S2_nan_filtered_control_44,train,skill,Median | Table,3
+S2_nan_filtered_control_44,train,skill,Unit Rate,3
+S2_nan_filtered_control_44,train,skill,Calculations with Similar Figures,3
+S2_nan_filtered_control_44,train,skill,Percent Of,3
+S2_nan_filtered_control_44,train,skill,Area Irregular Figure,3
+S2_nan_filtered_control_44,train,skill,Square Root,2
+S2_nan_filtered_control_44,train,skill,Surface Area Rectangular Prism,2
+S2_nan_filtered_control_44,train,skill,Volume Sphere,2
+S2_nan_filtered_control_44,train,skill,Rotations,2
+S2_nan_filtered_control_44,train,skill,Pattern Finding,2
+S2_nan_filtered_control_44,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S2_nan_filtered_control_44,train,skill,Ordering Integers | Ordering Real Numbers | Square Root,2
+S2_nan_filtered_control_44,train,skill,Volume Rectangular Prism,2
+S2_nan_filtered_control_44,train,skill,Division Fractions,2
+S2_nan_filtered_control_44,train,skill,Venn Diagram,2
+S2_nan_filtered_control_44,train,skill,Mean | Table,2
+S2_nan_filtered_control_44,train,skill,Mean | Stem and Leaf Plot,2
+S2_nan_filtered_control_44,train,skill,Area Trapezoid,2
+S2_nan_filtered_control_44,train,skill,Estimation | Square Root,1
+S2_nan_filtered_control_44,train,skill,Histogram as Table or Graph,1
+S2_nan_filtered_control_44,train,skill,Unit Conversion Within a System | Unit Rate,1
+S2_nan_filtered_control_44,train,skill,Greatest Common Factor,1
+S2_nan_filtered_control_44,train,skill,Solving for a variable,1
+S2_nan_filtered_control_44,train,skill,Number Line | Solving Inequalities,1
+S2_nan_filtered_control_44,train,skill,Addition Whole Numbers,1
+S2_nan_filtered_control_44,train,skill,Percent Of | Venn Diagram,1
+S2_nan_filtered_control_44,train,skill,Ordering Fractions,1
+S2_nan_filtered_control_44,train,skill,Write Linear Equation from Ordered Pairs,1
+S2_nan_filtered_control_44,train,skill,Interior Angles Figures with More than 3 Sides | Interior Angles Triangle,1
+S2_nan_filtered_control_44,train,skill,D.4.8-understanding-concept-of-probabilities,1
+S2_nan_filtered_control_44,train,skill,Divisibility Rules,1
+S2_nan_filtered_control_44,train,skill,Prime Number,1
+S2_nan_filtered_control_44,train,skill,Exponents,1
+S2_nan_filtered_control_44,train,skill,Median,1
+S2_nan_filtered_control_44,train,skill,Mean,1
+S2_nan_filtered_control_44,train,skill,Range | Stem and Leaf Plot,1
+S2_nan_filtered_control_44,train,skill,Rounding,1
+S2_nan_filtered_control_44,train,skill,Multiplication and Division Positive Decimals,1
+S2_nan_filtered_control_44,train,skill,Solving Systems of Linear Equations,1
+S2_nan_filtered_control_44,train,skill,Range,1
+S2_nan_filtered_control_44,train,skill,Absolute Value | Subtraction Whole Numbers,1
+S2_nan_filtered_control_44,train,skill,Absolute Value,1
+S2_nan_filtered_control_44,train,skill,"Order of Operations +,-,/,* () positive reals",1
+S2_nan_filtered_control_44,train,skill,Pattern Finding  | Write Linear Equation from Situation,1
+S2_nan_filtered_control_44,train,skill,Absolute Value | Addition Whole Numbers,1
+S2_nan_filtered_control_44,train,skill,Probability of a Single Event,1
+S2_nan_filtered_control_44,train,skill,Finding Slope From Equation,1
+S2_nan_filtered_control_44,train,skill,Calculations with Similar Figures | Effect of Changing Dimensions of a Shape Prportionally,1
+S2_nan_filtered_control_44,train,skill,Circumference,1
+S2_nan_filtered_control_44,train,skill,Perimeter of a Polygon,1
+S2_nan_filtered_control_44,train,answer_type,algebra,213
+S2_nan_filtered_control_44,train,answer_type,fill_in_1,38
+S2_nan_filtered_control_44,train,answer_type,choose_1,16
+S2_nan_filtered_control_44,train,answer_type,choose_n,1
+S2_nan_filtered_control_44,validation,skill,General Mathematics,10
+S2_nan_filtered_control_44,validation,skill,Equation Solving Two or Fewer Steps,5
+S2_nan_filtered_control_44,validation,skill,Proportion,3
+S2_nan_filtered_control_44,validation,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S2_nan_filtered_control_44,validation,skill,Solving for a variable,2
+S2_nan_filtered_control_44,validation,skill,Algebraic Solving,2
+S2_nan_filtered_control_44,validation,skill,Addition and Subtraction Integers,2
+S2_nan_filtered_control_44,validation,skill,Multiplication and Division Integers,2
+S2_nan_filtered_control_44,validation,skill,Write Linear Equation from Graph,2
+S2_nan_filtered_control_44,validation,skill,Addition Whole Numbers,1
+S2_nan_filtered_control_44,validation,skill,Prime Number,1
+S2_nan_filtered_control_44,validation,skill,Volume Sphere,1
+S2_nan_filtered_control_44,validation,skill,Area Circle,1
+S2_nan_filtered_control_44,validation,skill,Reflection,1
+S2_nan_filtered_control_44,validation,skill,Percent Of | Venn Diagram,1
+S2_nan_filtered_control_44,validation,skill,Equation Solving More Than Two Steps,1
+S2_nan_filtered_control_44,validation,skill,Probability of Two Distinct Events,1
+S2_nan_filtered_control_44,validation,skill,Least Common Multiple,1
+S2_nan_filtered_control_44,validation,skill,Absolute Value | Addition Whole Numbers,1
+S2_nan_filtered_control_44,validation,skill,Order of Operations All,1
+S2_nan_filtered_control_44,validation,skill,Multiplication Fractions,1
+S2_nan_filtered_control_44,validation,skill,Surface Area Rectangular Prism,1
+S2_nan_filtered_control_44,validation,skill,Unit Conversion Within a System,1
+S2_nan_filtered_control_44,validation,skill,Multiplication and Division Positive Decimals,1
+S2_nan_filtered_control_44,validation,skill,Conversion of Fraction Decimals Percents,1
+S2_nan_filtered_control_44,validation,skill,Absolute Value,1
+S2_nan_filtered_control_44,validation,skill,Counting Methods,1
+S2_nan_filtered_control_44,validation,skill,Probability of a Single Event,1
+S2_nan_filtered_control_44,validation,skill,Surface Area Cylinder,1
+S2_nan_filtered_control_44,validation,skill,Scatter Plot,1
+S2_nan_filtered_control_44,validation,skill,Range,1
+S2_nan_filtered_control_44,validation,skill,Finding Percents,1
+S2_nan_filtered_control_44,validation,answer_type,algebra,40
+S2_nan_filtered_control_44,validation,answer_type,choose_1,9
+S2_nan_filtered_control_44,validation,answer_type,fill_in_1,5
+S2_nan_filtered_control_44,test,skill,Equation Solving Two or Fewer Steps,5
+S2_nan_filtered_control_44,test,skill,Addition and Subtraction Integers,4
+S2_nan_filtered_control_44,test,skill,Conversion of Fraction Decimals Percents,3
+S2_nan_filtered_control_44,test,skill,Addition and Subtraction Positive Decimals,3
+S2_nan_filtered_control_44,test,skill,Divisibility Rules,2
+S2_nan_filtered_control_44,test,skill,Volume Sphere,2
+S2_nan_filtered_control_44,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S2_nan_filtered_control_44,test,skill,Percent Of,2
+S2_nan_filtered_control_44,test,skill,Addition and Subtraction Fractions,2
+S2_nan_filtered_control_44,test,skill,Area Circle,1
+S2_nan_filtered_control_44,test,skill,Finding Percents,1
+S2_nan_filtered_control_44,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S2_nan_filtered_control_44,test,skill,Solving for a variable,1
+S2_nan_filtered_control_44,test,skill,Proportion,1
+S2_nan_filtered_control_44,test,skill,Write Linear Equation from Situation,1
+S2_nan_filtered_control_44,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S2_nan_filtered_control_44,test,skill,Scientific Notation,1
+S2_nan_filtered_control_44,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S2_nan_filtered_control_44,test,skill,Range,1
+S2_nan_filtered_control_44,test,skill,Box and Whisker | Range,1
+S2_nan_filtered_control_44,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S2_nan_filtered_control_44,test,skill,Division Fractions,1
+S2_nan_filtered_control_44,test,skill,Ordering Positive Decimals,1
+S2_nan_filtered_control_44,test,skill,Mean,1
+S2_nan_filtered_control_44,test,skill,Multiplication Fractions,1
+S2_nan_filtered_control_44,test,skill,Probability of a Single Event,1
+S2_nan_filtered_control_44,test,skill,Pythagorean Theorem,1
+S2_nan_filtered_control_44,test,answer_type,algebra,36
+S2_nan_filtered_control_44,test,answer_type,choose_1,4
+S2_nan_filtered_control_44,test,answer_type,fill_in_1,3
+S3_problem_disjoint_control_42,train,skill,General Mathematics,93
+S3_problem_disjoint_control_42,train,skill,Equation Solving Two or Fewer Steps,29
+S3_problem_disjoint_control_42,train,skill,Conversion of Fraction Decimals Percents,17
+S3_problem_disjoint_control_42,train,skill,Write Linear Equation from Graph,12
+S3_problem_disjoint_control_42,train,skill,Addition and Subtraction Integers,11
+S3_problem_disjoint_control_42,train,skill,Multiplication Fractions,10
+S3_problem_disjoint_control_42,train,skill,Equation Solving More Than Two Steps,8
+S3_problem_disjoint_control_42,train,skill,Counting Methods | Probability of Two Distinct Events,7
+S3_problem_disjoint_control_42,train,skill,Finding Percents,6
+S3_problem_disjoint_control_42,train,skill,Ordering Positive Decimals,6
+S3_problem_disjoint_control_42,train,skill,Addition and Subtraction Positive Decimals,6
+S3_problem_disjoint_control_42,train,skill,Addition and Subtraction Fractions,5
+S3_problem_disjoint_control_42,train,skill,Order of Operations All,5
+S3_problem_disjoint_control_42,train,skill,Circle Graph | Percent Of,5
+S3_problem_disjoint_control_42,train,skill,Pattern Finding  | Subtraction Whole Numbers,5
+S3_problem_disjoint_control_42,train,skill,Probability of Two Distinct Events,5
+S3_problem_disjoint_control_42,train,skill,Square Root,4
+S3_problem_disjoint_control_42,train,skill,Pythagorean Theorem,4
+S3_problem_disjoint_control_42,train,skill,Proportion,4
+S3_problem_disjoint_control_42,train,skill,Venn Diagram,4
+S3_problem_disjoint_control_42,train,skill,Scatter Plot,4
+S3_problem_disjoint_control_42,train,skill,Median | Table,4
+S3_problem_disjoint_control_42,train,skill,Ordering Integers | Ordering Real Numbers | Square Root,3
+S3_problem_disjoint_control_42,train,skill,Volume Sphere,3
+S3_problem_disjoint_control_42,train,skill,Multiplication and Division Integers,3
+S3_problem_disjoint_control_42,train,skill,Calculations with Similar Figures,3
+S3_problem_disjoint_control_42,train,skill,Percent Of,3
+S3_problem_disjoint_control_42,train,skill,Area Irregular Figure,3
+S3_problem_disjoint_control_42,train,skill,Area Trapezoid,2
+S3_problem_disjoint_control_42,train,skill,Surface Area Rectangular Prism,2
+S3_problem_disjoint_control_42,train,skill,Algebraic Solving,2
+S3_problem_disjoint_control_42,train,skill,Solving for a variable,2
+S3_problem_disjoint_control_42,train,skill,Pattern Finding,2
+S3_problem_disjoint_control_42,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S3_problem_disjoint_control_42,train,skill,Volume Cylinder,2
+S3_problem_disjoint_control_42,train,skill,Unit Rate,2
+S3_problem_disjoint_control_42,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,2
+S3_problem_disjoint_control_42,train,skill,Absolute Value | Subtraction Whole Numbers,2
+S3_problem_disjoint_control_42,train,skill,Prime Number,2
+S3_problem_disjoint_control_42,train,skill,Mean | Table,2
+S3_problem_disjoint_control_42,train,skill,Mean | Stem and Leaf Plot,2
+S3_problem_disjoint_control_42,train,skill,Pattern Finding  | Write Linear Equation from Situation,2
+S3_problem_disjoint_control_42,train,skill,Rotations,2
+S3_problem_disjoint_control_42,train,skill,Estimation | Square Root,1
+S3_problem_disjoint_control_42,train,skill,Histogram as Table or Graph,1
+S3_problem_disjoint_control_42,train,skill,Unit Conversion Within a System | Unit Rate,1
+S3_problem_disjoint_control_42,train,skill,Greatest Common Factor,1
+S3_problem_disjoint_control_42,train,skill,Number Line | Solving Inequalities,1
+S3_problem_disjoint_control_42,train,skill,Addition Whole Numbers,1
+S3_problem_disjoint_control_42,train,skill,Percent Of | Venn Diagram,1
+S3_problem_disjoint_control_42,train,skill,Ordering Fractions,1
+S3_problem_disjoint_control_42,train,skill,Write Linear Equation from Ordered Pairs,1
+S3_problem_disjoint_control_42,train,skill,Volume Rectangular Prism,1
+S3_problem_disjoint_control_42,train,skill,Perimeter of a Polygon,1
+S3_problem_disjoint_control_42,train,skill,Interior Angles Figures with More than 3 Sides | Interior Angles Triangle,1
+S3_problem_disjoint_control_42,train,skill,Division Fractions,1
+S3_problem_disjoint_control_42,train,skill,D.4.8-understanding-concept-of-probabilities,1
+S3_problem_disjoint_control_42,train,skill,Divisibility Rules,1
+S3_problem_disjoint_control_42,train,skill,Area Circle,1
+S3_problem_disjoint_control_42,train,skill,Exponents,1
+S3_problem_disjoint_control_42,train,skill,Median,1
+S3_problem_disjoint_control_42,train,skill,Reflection,1
+S3_problem_disjoint_control_42,train,skill,Ordering Integers,1
+S3_problem_disjoint_control_42,train,skill,Mean,1
+S3_problem_disjoint_control_42,train,skill,Range | Stem and Leaf Plot,1
+S3_problem_disjoint_control_42,train,skill,Multiplication and Division Positive Decimals,1
+S3_problem_disjoint_control_42,train,skill,Solving Systems of Linear Equations,1
+S3_problem_disjoint_control_42,train,skill,Range,1
+S3_problem_disjoint_control_42,train,skill,Absolute Value,1
+S3_problem_disjoint_control_42,train,skill,"Order of Operations +,-,/,* () positive reals",1
+S3_problem_disjoint_control_42,train,skill,Box and Whisker | Median,1
+S3_problem_disjoint_control_42,train,skill,Absolute Value | Addition Whole Numbers,1
+S3_problem_disjoint_control_42,train,skill,Probability of a Single Event,1
+S3_problem_disjoint_control_42,train,skill,Area Rectangle,1
+S3_problem_disjoint_control_42,train,skill,Finding Slope From Equation,1
+S3_problem_disjoint_control_42,train,skill,Calculations with Similar Figures | Effect of Changing Dimensions of a Shape Prportionally,1
+S3_problem_disjoint_control_42,train,skill,Circumference,1
+S3_problem_disjoint_control_42,train,skill,Addition and Subtraction Positive Decimals | Unit Conversion Within a System,1
+S3_problem_disjoint_control_42,train,answer_type,algebra,265
+S3_problem_disjoint_control_42,train,answer_type,fill_in_1,47
+S3_problem_disjoint_control_42,train,answer_type,choose_1,24
+S3_problem_disjoint_control_42,train,answer_type,choose_n,1
+S3_problem_disjoint_control_42,validation,skill,General Mathematics,12
+S3_problem_disjoint_control_42,validation,skill,Equation Solving Two or Fewer Steps,6
+S3_problem_disjoint_control_42,validation,skill,Proportion,3
+S3_problem_disjoint_control_42,validation,skill,Addition and Subtraction Integers,3
+S3_problem_disjoint_control_42,validation,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S3_problem_disjoint_control_42,validation,skill,Histogram as Table or Graph,3
+S3_problem_disjoint_control_42,validation,skill,Solving for a variable,2
+S3_problem_disjoint_control_42,validation,skill,Algebraic Solving,2
+S3_problem_disjoint_control_42,validation,skill,Multiplication and Division Integers,2
+S3_problem_disjoint_control_42,validation,skill,Finding Percents,2
+S3_problem_disjoint_control_42,validation,skill,Absolute Value | Addition Whole Numbers,2
+S3_problem_disjoint_control_42,validation,skill,Write Linear Equation from Graph,2
+S3_problem_disjoint_control_42,validation,skill,Addition Whole Numbers,1
+S3_problem_disjoint_control_42,validation,skill,Circle Graph | Equivalent Fractions,1
+S3_problem_disjoint_control_42,validation,skill,Prime Number,1
+S3_problem_disjoint_control_42,validation,skill,Volume Sphere,1
+S3_problem_disjoint_control_42,validation,skill,Area Circle,1
+S3_problem_disjoint_control_42,validation,skill,Reflection,1
+S3_problem_disjoint_control_42,validation,skill,Percent Of | Venn Diagram,1
+S3_problem_disjoint_control_42,validation,skill,Equation Solving More Than Two Steps,1
+S3_problem_disjoint_control_42,validation,skill,Probability of Two Distinct Events,1
+S3_problem_disjoint_control_42,validation,skill,Least Common Multiple,1
+S3_problem_disjoint_control_42,validation,skill,Order of Operations All,1
+S3_problem_disjoint_control_42,validation,skill,Multiplication Fractions,1
+S3_problem_disjoint_control_42,validation,skill,Surface Area Rectangular Prism,1
+S3_problem_disjoint_control_42,validation,skill,Unit Conversion Within a System,1
+S3_problem_disjoint_control_42,validation,skill,Multiplication and Division Positive Decimals,1
+S3_problem_disjoint_control_42,validation,skill,Exponents,1
+S3_problem_disjoint_control_42,validation,skill,Conversion of Fraction Decimals Percents,1
+S3_problem_disjoint_control_42,validation,skill,Circle Graph | Percent Of,1
+S3_problem_disjoint_control_42,validation,skill,Absolute Value,1
+S3_problem_disjoint_control_42,validation,skill,Probability of a Single Event,1
+S3_problem_disjoint_control_42,validation,skill,Surface Area Cylinder,1
+S3_problem_disjoint_control_42,validation,skill,Scatter Plot,1
+S3_problem_disjoint_control_42,validation,skill,Range,1
+S3_problem_disjoint_control_42,validation,answer_type,algebra,48
+S3_problem_disjoint_control_42,validation,answer_type,choose_1,9
+S3_problem_disjoint_control_42,validation,answer_type,fill_in_1,8
+S3_problem_disjoint_control_42,test,skill,General Mathematics,21
+S3_problem_disjoint_control_42,test,skill,Equation Solving Two or Fewer Steps,5
+S3_problem_disjoint_control_42,test,skill,Addition and Subtraction Integers,4
+S3_problem_disjoint_control_42,test,skill,Conversion of Fraction Decimals Percents,3
+S3_problem_disjoint_control_42,test,skill,Addition and Subtraction Positive Decimals,3
+S3_problem_disjoint_control_42,test,skill,Divisibility Rules,2
+S3_problem_disjoint_control_42,test,skill,Volume Sphere,2
+S3_problem_disjoint_control_42,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S3_problem_disjoint_control_42,test,skill,Percent Of,2
+S3_problem_disjoint_control_42,test,skill,Addition and Subtraction Fractions,2
+S3_problem_disjoint_control_42,test,skill,Area Circle,1
+S3_problem_disjoint_control_42,test,skill,Finding Percents,1
+S3_problem_disjoint_control_42,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S3_problem_disjoint_control_42,test,skill,Solving for a variable,1
+S3_problem_disjoint_control_42,test,skill,Proportion,1
+S3_problem_disjoint_control_42,test,skill,Write Linear Equation from Situation,1
+S3_problem_disjoint_control_42,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S3_problem_disjoint_control_42,test,skill,Scientific Notation,1
+S3_problem_disjoint_control_42,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S3_problem_disjoint_control_42,test,skill,Range,1
+S3_problem_disjoint_control_42,test,skill,Box and Whisker | Range,1
+S3_problem_disjoint_control_42,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S3_problem_disjoint_control_42,test,skill,Division Fractions,1
+S3_problem_disjoint_control_42,test,skill,Ordering Positive Decimals,1
+S3_problem_disjoint_control_42,test,skill,Mean,1
+S3_problem_disjoint_control_42,test,skill,Multiplication Fractions,1
+S3_problem_disjoint_control_42,test,skill,Probability of a Single Event,1
+S3_problem_disjoint_control_42,test,skill,Pythagorean Theorem,1
+S3_problem_disjoint_control_42,test,answer_type,algebra,43
+S3_problem_disjoint_control_42,test,answer_type,fill_in_1,13
+S3_problem_disjoint_control_42,test,answer_type,choose_1,8
+S3_problem_disjoint_control_43,train,skill,General Mathematics,98
+S3_problem_disjoint_control_43,train,skill,Equation Solving Two or Fewer Steps,26
+S3_problem_disjoint_control_43,train,skill,Conversion of Fraction Decimals Percents,17
+S3_problem_disjoint_control_43,train,skill,Write Linear Equation from Graph,12
+S3_problem_disjoint_control_43,train,skill,Addition and Subtraction Integers,10
+S3_problem_disjoint_control_43,train,skill,Multiplication Fractions,9
+S3_problem_disjoint_control_43,train,skill,Proportion,6
+S3_problem_disjoint_control_43,train,skill,Probability of Two Distinct Events,6
+S3_problem_disjoint_control_43,train,skill,Addition and Subtraction Fractions,6
+S3_problem_disjoint_control_43,train,skill,Circle Graph | Percent Of,6
+S3_problem_disjoint_control_43,train,skill,Pattern Finding  | Subtraction Whole Numbers,6
+S3_problem_disjoint_control_43,train,skill,Equation Solving More Than Two Steps,6
+S3_problem_disjoint_control_43,train,skill,Ordering Positive Decimals,6
+S3_problem_disjoint_control_43,train,skill,Addition and Subtraction Positive Decimals,6
+S3_problem_disjoint_control_43,train,skill,Finding Percents,5
+S3_problem_disjoint_control_43,train,skill,Multiplication and Division Integers,5
+S3_problem_disjoint_control_43,train,skill,Counting Methods | Probability of Two Distinct Events,5
+S3_problem_disjoint_control_43,train,skill,Square Root,4
+S3_problem_disjoint_control_43,train,skill,Order of Operations All,4
+S3_problem_disjoint_control_43,train,skill,Scatter Plot,4
+S3_problem_disjoint_control_43,train,skill,Median | Table,4
+S3_problem_disjoint_control_43,train,skill,Ordering Integers | Ordering Real Numbers | Square Root,3
+S3_problem_disjoint_control_43,train,skill,Pythagorean Theorem,3
+S3_problem_disjoint_control_43,train,skill,Area Trapezoid,3
+S3_problem_disjoint_control_43,train,skill,Volume Sphere,3
+S3_problem_disjoint_control_43,train,skill,Venn Diagram,3
+S3_problem_disjoint_control_43,train,skill,Unit Rate,3
+S3_problem_disjoint_control_43,train,skill,Percent Of,3
+S3_problem_disjoint_control_43,train,skill,Area Irregular Figure,3
+S3_problem_disjoint_control_43,train,skill,Histogram as Table or Graph,2
+S3_problem_disjoint_control_43,train,skill,Surface Area Rectangular Prism,2
+S3_problem_disjoint_control_43,train,skill,Rotations,2
+S3_problem_disjoint_control_43,train,skill,Algebraic Solving,2
+S3_problem_disjoint_control_43,train,skill,Solving for a variable,2
+S3_problem_disjoint_control_43,train,skill,Pattern Finding,2
+S3_problem_disjoint_control_43,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S3_problem_disjoint_control_43,train,skill,Volume Cylinder,2
+S3_problem_disjoint_control_43,train,skill,Volume Rectangular Prism,2
+S3_problem_disjoint_control_43,train,skill,Perimeter of a Polygon,2
+S3_problem_disjoint_control_43,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,2
+S3_problem_disjoint_control_43,train,skill,Absolute Value | Subtraction Whole Numbers,2
+S3_problem_disjoint_control_43,train,skill,Prime Number,2
+S3_problem_disjoint_control_43,train,skill,Mean | Table,2
+S3_problem_disjoint_control_43,train,skill,Mean | Stem and Leaf Plot,2
+S3_problem_disjoint_control_43,train,skill,Pattern Finding  | Write Linear Equation from Situation,2
+S3_problem_disjoint_control_43,train,skill,Estimation | Square Root,1
+S3_problem_disjoint_control_43,train,skill,Unit Conversion Within a System | Unit Rate,1
+S3_problem_disjoint_control_43,train,skill,Greatest Common Factor,1
+S3_problem_disjoint_control_43,train,skill,Number Line | Solving Inequalities,1
+S3_problem_disjoint_control_43,train,skill,Addition Whole Numbers,1
+S3_problem_disjoint_control_43,train,skill,Percent Of | Venn Diagram,1
+S3_problem_disjoint_control_43,train,skill,Ordering Fractions,1
+S3_problem_disjoint_control_43,train,skill,Write Linear Equation from Ordered Pairs,1
+S3_problem_disjoint_control_43,train,skill,Interior Angles Figures with More than 3 Sides | Interior Angles Triangle,1
+S3_problem_disjoint_control_43,train,skill,Division Fractions,1
+S3_problem_disjoint_control_43,train,skill,D.4.8-understanding-concept-of-probabilities,1
+S3_problem_disjoint_control_43,train,skill,Divisibility Rules,1
+S3_problem_disjoint_control_43,train,skill,Area Circle,1
+S3_problem_disjoint_control_43,train,skill,Exponents,1
+S3_problem_disjoint_control_43,train,skill,Median,1
+S3_problem_disjoint_control_43,train,skill,Mode | Stem and Leaf Plot,1
+S3_problem_disjoint_control_43,train,skill,Ordering Integers,1
+S3_problem_disjoint_control_43,train,skill,Mean,1
+S3_problem_disjoint_control_43,train,skill,Range | Stem and Leaf Plot,1
+S3_problem_disjoint_control_43,train,skill,Rounding,1
+S3_problem_disjoint_control_43,train,skill,Multiplication and Division Positive Decimals,1
+S3_problem_disjoint_control_43,train,skill,Solving Systems of Linear Equations,1
+S3_problem_disjoint_control_43,train,skill,Range,1
+S3_problem_disjoint_control_43,train,skill,"Order of Operations +,-,/,* () positive reals",1
+S3_problem_disjoint_control_43,train,skill,Box and Whisker | Median,1
+S3_problem_disjoint_control_43,train,skill,Absolute Value | Addition Whole Numbers,1
+S3_problem_disjoint_control_43,train,skill,Finding Slope From Equation,1
+S3_problem_disjoint_control_43,train,skill,Circumference,1
+S3_problem_disjoint_control_43,train,skill,Calculations with Similar Figures,1
+S3_problem_disjoint_control_43,train,skill,Addition and Subtraction Positive Decimals | Unit Conversion Within a System,1
+S3_problem_disjoint_control_43,train,answer_type,algebra,266
+S3_problem_disjoint_control_43,train,answer_type,fill_in_1,47
+S3_problem_disjoint_control_43,train,answer_type,choose_1,23
+S3_problem_disjoint_control_43,train,answer_type,choose_n,1
+S3_problem_disjoint_control_43,validation,skill,General Mathematics,12
+S3_problem_disjoint_control_43,validation,skill,Equation Solving Two or Fewer Steps,6
+S3_problem_disjoint_control_43,validation,skill,Addition and Subtraction Integers,3
+S3_problem_disjoint_control_43,validation,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S3_problem_disjoint_control_43,validation,skill,Histogram as Table or Graph,3
+S3_problem_disjoint_control_43,validation,skill,Solving for a variable,2
+S3_problem_disjoint_control_43,validation,skill,Algebraic Solving,2
+S3_problem_disjoint_control_43,validation,skill,Proportion,2
+S3_problem_disjoint_control_43,validation,skill,Multiplication and Division Integers,2
+S3_problem_disjoint_control_43,validation,skill,Finding Percents,2
+S3_problem_disjoint_control_43,validation,skill,Absolute Value | Addition Whole Numbers,2
+S3_problem_disjoint_control_43,validation,skill,Write Linear Equation from Graph,2
+S3_problem_disjoint_control_43,validation,skill,Addition Whole Numbers,1
+S3_problem_disjoint_control_43,validation,skill,Circle Graph | Equivalent Fractions,1
+S3_problem_disjoint_control_43,validation,skill,Prime Number,1
+S3_problem_disjoint_control_43,validation,skill,Volume Sphere,1
+S3_problem_disjoint_control_43,validation,skill,Area Circle,1
+S3_problem_disjoint_control_43,validation,skill,Reflection,1
+S3_problem_disjoint_control_43,validation,skill,Percent Of | Venn Diagram,1
+S3_problem_disjoint_control_43,validation,skill,Equation Solving More Than Two Steps,1
+S3_problem_disjoint_control_43,validation,skill,Probability of Two Distinct Events,1
+S3_problem_disjoint_control_43,validation,skill,Least Common Multiple,1
+S3_problem_disjoint_control_43,validation,skill,Order of Operations All,1
+S3_problem_disjoint_control_43,validation,skill,Multiplication Fractions,1
+S3_problem_disjoint_control_43,validation,skill,Surface Area Rectangular Prism,1
+S3_problem_disjoint_control_43,validation,skill,Unit Conversion Within a System,1
+S3_problem_disjoint_control_43,validation,skill,Multiplication and Division Positive Decimals,1
+S3_problem_disjoint_control_43,validation,skill,Exponents,1
+S3_problem_disjoint_control_43,validation,skill,Conversion of Fraction Decimals Percents,1
+S3_problem_disjoint_control_43,validation,skill,Circle Graph | Percent Of,1
+S3_problem_disjoint_control_43,validation,skill,Absolute Value,1
+S3_problem_disjoint_control_43,validation,skill,Counting Methods,1
+S3_problem_disjoint_control_43,validation,skill,Probability of a Single Event,1
+S3_problem_disjoint_control_43,validation,skill,Surface Area Cylinder,1
+S3_problem_disjoint_control_43,validation,skill,Scatter Plot,1
+S3_problem_disjoint_control_43,validation,skill,Range,1
+S3_problem_disjoint_control_43,validation,answer_type,algebra,49
+S3_problem_disjoint_control_43,validation,answer_type,choose_1,8
+S3_problem_disjoint_control_43,validation,answer_type,fill_in_1,8
+S3_problem_disjoint_control_43,test,skill,General Mathematics,21
+S3_problem_disjoint_control_43,test,skill,Equation Solving Two or Fewer Steps,5
+S3_problem_disjoint_control_43,test,skill,Addition and Subtraction Integers,4
+S3_problem_disjoint_control_43,test,skill,Conversion of Fraction Decimals Percents,3
+S3_problem_disjoint_control_43,test,skill,Addition and Subtraction Positive Decimals,3
+S3_problem_disjoint_control_43,test,skill,Divisibility Rules,2
+S3_problem_disjoint_control_43,test,skill,Volume Sphere,2
+S3_problem_disjoint_control_43,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S3_problem_disjoint_control_43,test,skill,Percent Of,2
+S3_problem_disjoint_control_43,test,skill,Addition and Subtraction Fractions,2
+S3_problem_disjoint_control_43,test,skill,Area Circle,1
+S3_problem_disjoint_control_43,test,skill,Finding Percents,1
+S3_problem_disjoint_control_43,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S3_problem_disjoint_control_43,test,skill,Solving for a variable,1
+S3_problem_disjoint_control_43,test,skill,Proportion,1
+S3_problem_disjoint_control_43,test,skill,Write Linear Equation from Situation,1
+S3_problem_disjoint_control_43,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S3_problem_disjoint_control_43,test,skill,Scientific Notation,1
+S3_problem_disjoint_control_43,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S3_problem_disjoint_control_43,test,skill,Range,1
+S3_problem_disjoint_control_43,test,skill,Box and Whisker | Range,1
+S3_problem_disjoint_control_43,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S3_problem_disjoint_control_43,test,skill,Division Fractions,1
+S3_problem_disjoint_control_43,test,skill,Ordering Positive Decimals,1
+S3_problem_disjoint_control_43,test,skill,Mean,1
+S3_problem_disjoint_control_43,test,skill,Multiplication Fractions,1
+S3_problem_disjoint_control_43,test,skill,Probability of a Single Event,1
+S3_problem_disjoint_control_43,test,skill,Pythagorean Theorem,1
+S3_problem_disjoint_control_43,test,answer_type,algebra,43
+S3_problem_disjoint_control_43,test,answer_type,fill_in_1,13
+S3_problem_disjoint_control_43,test,answer_type,choose_1,8
+S3_problem_disjoint_control_44,train,skill,General Mathematics,95
+S3_problem_disjoint_control_44,train,skill,Equation Solving Two or Fewer Steps,26
+S3_problem_disjoint_control_44,train,skill,Conversion of Fraction Decimals Percents,15
+S3_problem_disjoint_control_44,train,skill,Multiplication Fractions,10
+S3_problem_disjoint_control_44,train,skill,Addition and Subtraction Integers,10
+S3_problem_disjoint_control_44,train,skill,Write Linear Equation from Graph,10
+S3_problem_disjoint_control_44,train,skill,Equation Solving More Than Two Steps,8
+S3_problem_disjoint_control_44,train,skill,Addition and Subtraction Fractions,7
+S3_problem_disjoint_control_44,train,skill,Counting Methods | Probability of Two Distinct Events,7
+S3_problem_disjoint_control_44,train,skill,Proportion,6
+S3_problem_disjoint_control_44,train,skill,Probability of Two Distinct Events,6
+S3_problem_disjoint_control_44,train,skill,Finding Percents,6
+S3_problem_disjoint_control_44,train,skill,Circle Graph | Percent Of,6
+S3_problem_disjoint_control_44,train,skill,Ordering Positive Decimals,6
+S3_problem_disjoint_control_44,train,skill,Addition and Subtraction Positive Decimals,6
+S3_problem_disjoint_control_44,train,skill,Order of Operations All,5
+S3_problem_disjoint_control_44,train,skill,Pattern Finding  | Subtraction Whole Numbers,5
+S3_problem_disjoint_control_44,train,skill,Multiplication and Division Integers,5
+S3_problem_disjoint_control_44,train,skill,Square Root,4
+S3_problem_disjoint_control_44,train,skill,Pythagorean Theorem,4
+S3_problem_disjoint_control_44,train,skill,Venn Diagram,4
+S3_problem_disjoint_control_44,train,skill,Scatter Plot,4
+S3_problem_disjoint_control_44,train,skill,Median | Table,4
+S3_problem_disjoint_control_44,train,skill,Ordering Integers | Ordering Real Numbers | Square Root,3
+S3_problem_disjoint_control_44,train,skill,Area Trapezoid,3
+S3_problem_disjoint_control_44,train,skill,Volume Sphere,3
+S3_problem_disjoint_control_44,train,skill,Rotations,3
+S3_problem_disjoint_control_44,train,skill,Unit Rate,3
+S3_problem_disjoint_control_44,train,skill,Calculations with Similar Figures,3
+S3_problem_disjoint_control_44,train,skill,Percent Of,3
+S3_problem_disjoint_control_44,train,skill,Area Irregular Figure,3
+S3_problem_disjoint_control_44,train,skill,Histogram as Table or Graph,2
+S3_problem_disjoint_control_44,train,skill,Surface Area Rectangular Prism,2
+S3_problem_disjoint_control_44,train,skill,Algebraic Solving,2
+S3_problem_disjoint_control_44,train,skill,Pattern Finding,2
+S3_problem_disjoint_control_44,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S3_problem_disjoint_control_44,train,skill,Volume Rectangular Prism,2
+S3_problem_disjoint_control_44,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,2
+S3_problem_disjoint_control_44,train,skill,Division Fractions,2
+S3_problem_disjoint_control_44,train,skill,Mean | Table,2
+S3_problem_disjoint_control_44,train,skill,Mean | Stem and Leaf Plot,2
+S3_problem_disjoint_control_44,train,skill,Estimation | Square Root,1
+S3_problem_disjoint_control_44,train,skill,Unit Conversion Within a System | Unit Rate,1
+S3_problem_disjoint_control_44,train,skill,Greatest Common Factor,1
+S3_problem_disjoint_control_44,train,skill,Solving for a variable,1
+S3_problem_disjoint_control_44,train,skill,Number Line | Solving Inequalities,1
+S3_problem_disjoint_control_44,train,skill,Addition Whole Numbers,1
+S3_problem_disjoint_control_44,train,skill,Percent Of | Venn Diagram,1
+S3_problem_disjoint_control_44,train,skill,Ordering Fractions,1
+S3_problem_disjoint_control_44,train,skill,Write Linear Equation from Ordered Pairs,1
+S3_problem_disjoint_control_44,train,skill,Interior Angles Figures with More than 3 Sides | Interior Angles Triangle,1
+S3_problem_disjoint_control_44,train,skill,D.4.8-understanding-concept-of-probabilities,1
+S3_problem_disjoint_control_44,train,skill,Divisibility Rules,1
+S3_problem_disjoint_control_44,train,skill,Prime Number,1
+S3_problem_disjoint_control_44,train,skill,Area Circle,1
+S3_problem_disjoint_control_44,train,skill,Exponents,1
+S3_problem_disjoint_control_44,train,skill,Median,1
+S3_problem_disjoint_control_44,train,skill,Reflection,1
+S3_problem_disjoint_control_44,train,skill,Mean,1
+S3_problem_disjoint_control_44,train,skill,Range | Stem and Leaf Plot,1
+S3_problem_disjoint_control_44,train,skill,Rounding,1
+S3_problem_disjoint_control_44,train,skill,Multiplication and Division Positive Decimals,1
+S3_problem_disjoint_control_44,train,skill,Solving Systems of Linear Equations,1
+S3_problem_disjoint_control_44,train,skill,Range,1
+S3_problem_disjoint_control_44,train,skill,Absolute Value | Subtraction Whole Numbers,1
+S3_problem_disjoint_control_44,train,skill,Absolute Value,1
+S3_problem_disjoint_control_44,train,skill,"Order of Operations +,-,/,* () positive reals",1
+S3_problem_disjoint_control_44,train,skill,Pattern Finding  | Write Linear Equation from Situation,1
+S3_problem_disjoint_control_44,train,skill,Absolute Value | Addition Whole Numbers,1
+S3_problem_disjoint_control_44,train,skill,Probability of a Single Event,1
+S3_problem_disjoint_control_44,train,skill,Area Rectangle,1
+S3_problem_disjoint_control_44,train,skill,Finding Slope From Equation,1
+S3_problem_disjoint_control_44,train,skill,Calculations with Similar Figures | Effect of Changing Dimensions of a Shape Prportionally,1
+S3_problem_disjoint_control_44,train,skill,Circumference,1
+S3_problem_disjoint_control_44,train,skill,Perimeter of a Polygon,1
+S3_problem_disjoint_control_44,train,answer_type,algebra,265
+S3_problem_disjoint_control_44,train,answer_type,fill_in_1,46
+S3_problem_disjoint_control_44,train,answer_type,choose_1,25
+S3_problem_disjoint_control_44,train,answer_type,choose_n,1
+S3_problem_disjoint_control_44,validation,skill,General Mathematics,12
+S3_problem_disjoint_control_44,validation,skill,Equation Solving Two or Fewer Steps,6
+S3_problem_disjoint_control_44,validation,skill,Proportion,3
+S3_problem_disjoint_control_44,validation,skill,Addition and Subtraction Integers,3
+S3_problem_disjoint_control_44,validation,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S3_problem_disjoint_control_44,validation,skill,Solving for a variable,2
+S3_problem_disjoint_control_44,validation,skill,Algebraic Solving,2
+S3_problem_disjoint_control_44,validation,skill,Multiplication and Division Integers,2
+S3_problem_disjoint_control_44,validation,skill,Finding Percents,2
+S3_problem_disjoint_control_44,validation,skill,Absolute Value | Addition Whole Numbers,2
+S3_problem_disjoint_control_44,validation,skill,Write Linear Equation from Graph,2
+S3_problem_disjoint_control_44,validation,skill,Histogram as Table or Graph,2
+S3_problem_disjoint_control_44,validation,skill,Addition Whole Numbers,1
+S3_problem_disjoint_control_44,validation,skill,Circle Graph | Equivalent Fractions,1
+S3_problem_disjoint_control_44,validation,skill,Prime Number,1
+S3_problem_disjoint_control_44,validation,skill,Volume Sphere,1
+S3_problem_disjoint_control_44,validation,skill,Area Circle,1
+S3_problem_disjoint_control_44,validation,skill,Reflection,1
+S3_problem_disjoint_control_44,validation,skill,Percent Of | Venn Diagram,1
+S3_problem_disjoint_control_44,validation,skill,Equation Solving More Than Two Steps,1
+S3_problem_disjoint_control_44,validation,skill,Probability of Two Distinct Events,1
+S3_problem_disjoint_control_44,validation,skill,Least Common Multiple,1
+S3_problem_disjoint_control_44,validation,skill,Order of Operations All,1
+S3_problem_disjoint_control_44,validation,skill,Multiplication Fractions,1
+S3_problem_disjoint_control_44,validation,skill,Surface Area Rectangular Prism,1
+S3_problem_disjoint_control_44,validation,skill,Unit Conversion Within a System,1
+S3_problem_disjoint_control_44,validation,skill,Multiplication and Division Positive Decimals,1
+S3_problem_disjoint_control_44,validation,skill,Exponents,1
+S3_problem_disjoint_control_44,validation,skill,Conversion of Fraction Decimals Percents,1
+S3_problem_disjoint_control_44,validation,skill,Circle Graph | Percent Of,1
+S3_problem_disjoint_control_44,validation,skill,Absolute Value,1
+S3_problem_disjoint_control_44,validation,skill,Counting Methods,1
+S3_problem_disjoint_control_44,validation,skill,Probability of a Single Event,1
+S3_problem_disjoint_control_44,validation,skill,Surface Area Cylinder,1
+S3_problem_disjoint_control_44,validation,skill,Scatter Plot,1
+S3_problem_disjoint_control_44,validation,skill,Range,1
+S3_problem_disjoint_control_44,validation,answer_type,algebra,49
+S3_problem_disjoint_control_44,validation,answer_type,choose_1,9
+S3_problem_disjoint_control_44,validation,answer_type,fill_in_1,7
+S3_problem_disjoint_control_44,test,skill,General Mathematics,21
+S3_problem_disjoint_control_44,test,skill,Equation Solving Two or Fewer Steps,5
+S3_problem_disjoint_control_44,test,skill,Addition and Subtraction Integers,4
+S3_problem_disjoint_control_44,test,skill,Conversion of Fraction Decimals Percents,3
+S3_problem_disjoint_control_44,test,skill,Addition and Subtraction Positive Decimals,3
+S3_problem_disjoint_control_44,test,skill,Divisibility Rules,2
+S3_problem_disjoint_control_44,test,skill,Volume Sphere,2
+S3_problem_disjoint_control_44,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S3_problem_disjoint_control_44,test,skill,Percent Of,2
+S3_problem_disjoint_control_44,test,skill,Addition and Subtraction Fractions,2
+S3_problem_disjoint_control_44,test,skill,Area Circle,1
+S3_problem_disjoint_control_44,test,skill,Finding Percents,1
+S3_problem_disjoint_control_44,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S3_problem_disjoint_control_44,test,skill,Solving for a variable,1
+S3_problem_disjoint_control_44,test,skill,Proportion,1
+S3_problem_disjoint_control_44,test,skill,Write Linear Equation from Situation,1
+S3_problem_disjoint_control_44,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S3_problem_disjoint_control_44,test,skill,Scientific Notation,1
+S3_problem_disjoint_control_44,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S3_problem_disjoint_control_44,test,skill,Range,1
+S3_problem_disjoint_control_44,test,skill,Box and Whisker | Range,1
+S3_problem_disjoint_control_44,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S3_problem_disjoint_control_44,test,skill,Division Fractions,1
+S3_problem_disjoint_control_44,test,skill,Ordering Positive Decimals,1
+S3_problem_disjoint_control_44,test,skill,Mean,1
+S3_problem_disjoint_control_44,test,skill,Multiplication Fractions,1
+S3_problem_disjoint_control_44,test,skill,Probability of a Single Event,1
+S3_problem_disjoint_control_44,test,skill,Pythagorean Theorem,1
+S3_problem_disjoint_control_44,test,answer_type,algebra,43
+S3_problem_disjoint_control_44,test,answer_type,fill_in_1,13
+S3_problem_disjoint_control_44,test,answer_type,choose_1,8
+S4_reference_disjoint_control_42,train,skill,General Mathematics,30
+S4_reference_disjoint_control_42,train,skill,Equation Solving Two or Fewer Steps,5
+S4_reference_disjoint_control_42,train,skill,Write Linear Equation from Graph,4
+S4_reference_disjoint_control_42,train,skill,Addition and Subtraction Integers,3
+S4_reference_disjoint_control_42,train,skill,Conversion of Fraction Decimals Percents,3
+S4_reference_disjoint_control_42,train,skill,Pythagorean Theorem,2
+S4_reference_disjoint_control_42,train,skill,Multiplication Fractions,2
+S4_reference_disjoint_control_42,train,skill,Proportion,2
+S4_reference_disjoint_control_42,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S4_reference_disjoint_control_42,train,skill,Venn Diagram,2
+S4_reference_disjoint_control_42,train,skill,Pattern Finding  | Write Linear Equation from Situation,2
+S4_reference_disjoint_control_42,train,skill,Square Root,1
+S4_reference_disjoint_control_42,train,skill,Surface Area Rectangular Prism,1
+S4_reference_disjoint_control_42,train,skill,Solving for a variable,1
+S4_reference_disjoint_control_42,train,skill,Algebraic Solving,1
+S4_reference_disjoint_control_42,train,skill,Pattern Finding  | Subtraction Whole Numbers,1
+S4_reference_disjoint_control_42,train,skill,Equation Solving More Than Two Steps,1
+S4_reference_disjoint_control_42,train,skill,Write Linear Equation from Ordered Pairs,1
+S4_reference_disjoint_control_42,train,skill,Perimeter of a Polygon,1
+S4_reference_disjoint_control_42,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,1
+S4_reference_disjoint_control_42,train,skill,Median | Table,1
+S4_reference_disjoint_control_42,train,skill,Order of Operations All,1
+S4_reference_disjoint_control_42,train,skill,Divisibility Rules,1
+S4_reference_disjoint_control_42,train,skill,Prime Number,1
+S4_reference_disjoint_control_42,train,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S4_reference_disjoint_control_42,train,skill,Reflection,1
+S4_reference_disjoint_control_42,train,skill,Mean,1
+S4_reference_disjoint_control_42,train,skill,Percent Of,1
+S4_reference_disjoint_control_42,train,skill,Multiplication and Division Positive Decimals,1
+S4_reference_disjoint_control_42,train,skill,Counting Methods | Probability of Two Distinct Events,1
+S4_reference_disjoint_control_42,train,skill,Probability of Two Distinct Events,1
+S4_reference_disjoint_control_42,train,skill,"Order of Operations +,-,/,* () positive reals",1
+S4_reference_disjoint_control_42,train,skill,Calculations with Similar Figures,1
+S4_reference_disjoint_control_42,train,skill,Ordering Positive Decimals,1
+S4_reference_disjoint_control_42,train,skill,Finding Percents,1
+S4_reference_disjoint_control_42,train,skill,Circumference,1
+S4_reference_disjoint_control_42,train,skill,Volume Cylinder,1
+S4_reference_disjoint_control_42,train,skill,Area Trapezoid,1
+S4_reference_disjoint_control_42,train,skill,Area Irregular Figure,1
+S4_reference_disjoint_control_42,train,answer_type,algebra,57
+S4_reference_disjoint_control_42,train,answer_type,fill_in_1,18
+S4_reference_disjoint_control_42,train,answer_type,choose_1,10
+S4_reference_disjoint_control_42,validation,skill,General Mathematics,8
+S4_reference_disjoint_control_42,validation,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S4_reference_disjoint_control_42,validation,skill,Equation Solving Two or Fewer Steps,2
+S4_reference_disjoint_control_42,validation,skill,Algebraic Solving,2
+S4_reference_disjoint_control_42,validation,skill,Multiplication and Division Integers,2
+S4_reference_disjoint_control_42,validation,skill,Circle Graph | Equivalent Fractions,1
+S4_reference_disjoint_control_42,validation,skill,Prime Number,1
+S4_reference_disjoint_control_42,validation,skill,Addition and Subtraction Integers,1
+S4_reference_disjoint_control_42,validation,skill,Equation Solving More Than Two Steps,1
+S4_reference_disjoint_control_42,validation,skill,Absolute Value | Addition Whole Numbers,1
+S4_reference_disjoint_control_42,validation,skill,Order of Operations All,1
+S4_reference_disjoint_control_42,validation,skill,Multiplication Fractions,1
+S4_reference_disjoint_control_42,validation,skill,Surface Area Rectangular Prism,1
+S4_reference_disjoint_control_42,validation,skill,Proportion,1
+S4_reference_disjoint_control_42,validation,skill,Circle Graph | Percent Of,1
+S4_reference_disjoint_control_42,validation,skill,Absolute Value,1
+S4_reference_disjoint_control_42,validation,skill,Range,1
+S4_reference_disjoint_control_42,validation,skill,Histogram as Table or Graph,1
+S4_reference_disjoint_control_42,validation,skill,Finding Percents,1
+S4_reference_disjoint_control_42,validation,skill,Solving for a variable,1
+S4_reference_disjoint_control_42,validation,answer_type,algebra,22
+S4_reference_disjoint_control_42,validation,answer_type,choose_1,6
+S4_reference_disjoint_control_42,validation,answer_type,fill_in_1,4
+S4_reference_disjoint_control_42,test,skill,General Mathematics,21
+S4_reference_disjoint_control_42,test,skill,Equation Solving Two or Fewer Steps,5
+S4_reference_disjoint_control_42,test,skill,Addition and Subtraction Integers,4
+S4_reference_disjoint_control_42,test,skill,Conversion of Fraction Decimals Percents,3
+S4_reference_disjoint_control_42,test,skill,Addition and Subtraction Positive Decimals,3
+S4_reference_disjoint_control_42,test,skill,Divisibility Rules,2
+S4_reference_disjoint_control_42,test,skill,Volume Sphere,2
+S4_reference_disjoint_control_42,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S4_reference_disjoint_control_42,test,skill,Percent Of,2
+S4_reference_disjoint_control_42,test,skill,Addition and Subtraction Fractions,2
+S4_reference_disjoint_control_42,test,skill,Area Circle,1
+S4_reference_disjoint_control_42,test,skill,Finding Percents,1
+S4_reference_disjoint_control_42,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S4_reference_disjoint_control_42,test,skill,Solving for a variable,1
+S4_reference_disjoint_control_42,test,skill,Proportion,1
+S4_reference_disjoint_control_42,test,skill,Write Linear Equation from Situation,1
+S4_reference_disjoint_control_42,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S4_reference_disjoint_control_42,test,skill,Scientific Notation,1
+S4_reference_disjoint_control_42,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S4_reference_disjoint_control_42,test,skill,Range,1
+S4_reference_disjoint_control_42,test,skill,Box and Whisker | Range,1
+S4_reference_disjoint_control_42,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S4_reference_disjoint_control_42,test,skill,Division Fractions,1
+S4_reference_disjoint_control_42,test,skill,Ordering Positive Decimals,1
+S4_reference_disjoint_control_42,test,skill,Mean,1
+S4_reference_disjoint_control_42,test,skill,Multiplication Fractions,1
+S4_reference_disjoint_control_42,test,skill,Probability of a Single Event,1
+S4_reference_disjoint_control_42,test,skill,Pythagorean Theorem,1
+S4_reference_disjoint_control_42,test,answer_type,algebra,43
+S4_reference_disjoint_control_42,test,answer_type,fill_in_1,13
+S4_reference_disjoint_control_42,test,answer_type,choose_1,8
+S4_reference_disjoint_control_43,train,skill,General Mathematics,32
+S4_reference_disjoint_control_43,train,skill,Conversion of Fraction Decimals Percents,5
+S4_reference_disjoint_control_43,train,skill,Pattern Finding  | Subtraction Whole Numbers,3
+S4_reference_disjoint_control_43,train,skill,Write Linear Equation from Graph,3
+S4_reference_disjoint_control_43,train,skill,Equation Solving Two or Fewer Steps,3
+S4_reference_disjoint_control_43,train,skill,Solving for a variable,2
+S4_reference_disjoint_control_43,train,skill,Ordering Fractions | Ordering Positive Decimals,2
+S4_reference_disjoint_control_43,train,skill,Multiplication Fractions,2
+S4_reference_disjoint_control_43,train,skill,Unit Rate,2
+S4_reference_disjoint_control_43,train,skill,Circle Graph | Percent Of,2
+S4_reference_disjoint_control_43,train,skill,Venn Diagram,2
+S4_reference_disjoint_control_43,train,skill,Percent Of,2
+S4_reference_disjoint_control_43,train,skill,Proportion,2
+S4_reference_disjoint_control_43,train,skill,Surface Area Rectangular Prism,1
+S4_reference_disjoint_control_43,train,skill,Unit Conversion Within a System | Unit Rate,1
+S4_reference_disjoint_control_43,train,skill,Algebraic Solving,1
+S4_reference_disjoint_control_43,train,skill,Histogram as Table or Graph,1
+S4_reference_disjoint_control_43,train,skill,Volume Rectangular Prism,1
+S4_reference_disjoint_control_43,train,skill,D.4.8-understanding-concept-of-probabilities,1
+S4_reference_disjoint_control_43,train,skill,Circle Graph | Equivalent Fractions | Finding Percents,1
+S4_reference_disjoint_control_43,train,skill,Addition and Subtraction Fractions,1
+S4_reference_disjoint_control_43,train,skill,Mean,1
+S4_reference_disjoint_control_43,train,skill,Square Root,1
+S4_reference_disjoint_control_43,train,skill,Addition and Subtraction Integers,1
+S4_reference_disjoint_control_43,train,skill,Scatter Plot,1
+S4_reference_disjoint_control_43,train,skill,Probability of Two Distinct Events,1
+S4_reference_disjoint_control_43,train,skill,Addition and Subtraction Positive Decimals,1
+S4_reference_disjoint_control_43,train,skill,Pattern Finding  | Write Linear Equation from Situation,1
+S4_reference_disjoint_control_43,train,skill,Absolute Value | Addition Whole Numbers,1
+S4_reference_disjoint_control_43,train,skill,Pattern Finding,1
+S4_reference_disjoint_control_43,train,skill,Rotations,1
+S4_reference_disjoint_control_43,train,skill,Calculations with Similar Figures,1
+S4_reference_disjoint_control_43,train,skill,Counting Methods | Probability of Two Distinct Events,1
+S4_reference_disjoint_control_43,train,skill,Volume Cylinder,1
+S4_reference_disjoint_control_43,train,skill,Area Irregular Figure,1
+S4_reference_disjoint_control_43,train,skill,Multiplication and Division Integers,1
+S4_reference_disjoint_control_43,train,answer_type,algebra,64
+S4_reference_disjoint_control_43,train,answer_type,fill_in_1,13
+S4_reference_disjoint_control_43,train,answer_type,choose_1,7
+S4_reference_disjoint_control_43,train,answer_type,choose_n,1
+S4_reference_disjoint_control_43,validation,skill,General Mathematics,3
+S4_reference_disjoint_control_43,validation,skill,Solving for a variable,2
+S4_reference_disjoint_control_43,validation,skill,Addition and Subtraction Integers,2
+S4_reference_disjoint_control_43,validation,skill,Equation Solving Two or Fewer Steps,2
+S4_reference_disjoint_control_43,validation,skill,Pattern Finding  | Subtraction Whole Numbers,2
+S4_reference_disjoint_control_43,validation,skill,Histogram as Table or Graph,2
+S4_reference_disjoint_control_43,validation,skill,Write Linear Equation from Graph,2
+S4_reference_disjoint_control_43,validation,skill,Circle Graph | Equivalent Fractions,1
+S4_reference_disjoint_control_43,validation,skill,Prime Number,1
+S4_reference_disjoint_control_43,validation,skill,Algebraic Solving,1
+S4_reference_disjoint_control_43,validation,skill,Volume Sphere,1
+S4_reference_disjoint_control_43,validation,skill,Reflection,1
+S4_reference_disjoint_control_43,validation,skill,Probability of Two Distinct Events,1
+S4_reference_disjoint_control_43,validation,skill,Order of Operations All,1
+S4_reference_disjoint_control_43,validation,skill,Multiplication Fractions,1
+S4_reference_disjoint_control_43,validation,skill,Unit Conversion Within a System,1
+S4_reference_disjoint_control_43,validation,skill,Multiplication and Division Positive Decimals,1
+S4_reference_disjoint_control_43,validation,skill,Conversion of Fraction Decimals Percents,1
+S4_reference_disjoint_control_43,validation,skill,Circle Graph | Percent Of,1
+S4_reference_disjoint_control_43,validation,skill,Absolute Value,1
+S4_reference_disjoint_control_43,validation,skill,Probability of a Single Event,1
+S4_reference_disjoint_control_43,validation,skill,Multiplication and Division Integers,1
+S4_reference_disjoint_control_43,validation,skill,Surface Area Cylinder,1
+S4_reference_disjoint_control_43,validation,skill,Finding Percents,1
+S4_reference_disjoint_control_43,validation,answer_type,algebra,26
+S4_reference_disjoint_control_43,validation,answer_type,fill_in_1,5
+S4_reference_disjoint_control_43,validation,answer_type,choose_1,1
+S4_reference_disjoint_control_43,test,skill,General Mathematics,21
+S4_reference_disjoint_control_43,test,skill,Equation Solving Two or Fewer Steps,5
+S4_reference_disjoint_control_43,test,skill,Addition and Subtraction Integers,4
+S4_reference_disjoint_control_43,test,skill,Conversion of Fraction Decimals Percents,3
+S4_reference_disjoint_control_43,test,skill,Addition and Subtraction Positive Decimals,3
+S4_reference_disjoint_control_43,test,skill,Divisibility Rules,2
+S4_reference_disjoint_control_43,test,skill,Volume Sphere,2
+S4_reference_disjoint_control_43,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S4_reference_disjoint_control_43,test,skill,Percent Of,2
+S4_reference_disjoint_control_43,test,skill,Addition and Subtraction Fractions,2
+S4_reference_disjoint_control_43,test,skill,Area Circle,1
+S4_reference_disjoint_control_43,test,skill,Finding Percents,1
+S4_reference_disjoint_control_43,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S4_reference_disjoint_control_43,test,skill,Solving for a variable,1
+S4_reference_disjoint_control_43,test,skill,Proportion,1
+S4_reference_disjoint_control_43,test,skill,Write Linear Equation from Situation,1
+S4_reference_disjoint_control_43,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S4_reference_disjoint_control_43,test,skill,Scientific Notation,1
+S4_reference_disjoint_control_43,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S4_reference_disjoint_control_43,test,skill,Range,1
+S4_reference_disjoint_control_43,test,skill,Box and Whisker | Range,1
+S4_reference_disjoint_control_43,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S4_reference_disjoint_control_43,test,skill,Division Fractions,1
+S4_reference_disjoint_control_43,test,skill,Ordering Positive Decimals,1
+S4_reference_disjoint_control_43,test,skill,Mean,1
+S4_reference_disjoint_control_43,test,skill,Multiplication Fractions,1
+S4_reference_disjoint_control_43,test,skill,Probability of a Single Event,1
+S4_reference_disjoint_control_43,test,skill,Pythagorean Theorem,1
+S4_reference_disjoint_control_43,test,answer_type,algebra,43
+S4_reference_disjoint_control_43,test,answer_type,fill_in_1,13
+S4_reference_disjoint_control_43,test,answer_type,choose_1,8
+S4_reference_disjoint_control_44,train,skill,General Mathematics,26
+S4_reference_disjoint_control_44,train,skill,Equation Solving Two or Fewer Steps,12
+S4_reference_disjoint_control_44,train,skill,Counting Methods | Probability of Two Distinct Events,3
+S4_reference_disjoint_control_44,train,skill,Multiplication Fractions,2
+S4_reference_disjoint_control_44,train,skill,Proportion,2
+S4_reference_disjoint_control_44,train,skill,Rotations,2
+S4_reference_disjoint_control_44,train,skill,Pattern Finding,2
+S4_reference_disjoint_control_44,train,skill,Circle Graph | Percent Of,2
+S4_reference_disjoint_control_44,train,skill,Equation Solving More Than Two Steps,2
+S4_reference_disjoint_control_44,train,skill,Multiplication and Division Integers,2
+S4_reference_disjoint_control_44,train,skill,Pattern Finding  | Subtraction Whole Numbers,2
+S4_reference_disjoint_control_44,train,skill,Write Linear Equation from Graph,2
+S4_reference_disjoint_control_44,train,skill,Scatter Plot,2
+S4_reference_disjoint_control_44,train,skill,Area Trapezoid,2
+S4_reference_disjoint_control_44,train,skill,Pythagorean Theorem,1
+S4_reference_disjoint_control_44,train,skill,Addition and Subtraction Integers,1
+S4_reference_disjoint_control_44,train,skill,Solving for a variable,1
+S4_reference_disjoint_control_44,train,skill,Number Line | Solving Inequalities,1
+S4_reference_disjoint_control_44,train,skill,Addition Whole Numbers,1
+S4_reference_disjoint_control_44,train,skill,Write Linear Equation from Ordered Pairs,1
+S4_reference_disjoint_control_44,train,skill,Conversion of Fraction Decimals Percents,1
+S4_reference_disjoint_control_44,train,skill,Ordering Fractions | Ordering Positive Decimals,1
+S4_reference_disjoint_control_44,train,skill,Median,1
+S4_reference_disjoint_control_44,train,skill,Finding Percents,1
+S4_reference_disjoint_control_44,train,skill,Surface Area Rectangular Prism,1
+S4_reference_disjoint_control_44,train,skill,Percent Of,1
+S4_reference_disjoint_control_44,train,skill,Ordering Positive Decimals,1
+S4_reference_disjoint_control_44,train,skill,Probability of Two Distinct Events,1
+S4_reference_disjoint_control_44,train,skill,Range,1
+S4_reference_disjoint_control_44,train,skill,Absolute Value | Subtraction Whole Numbers,1
+S4_reference_disjoint_control_44,train,skill,Addition and Subtraction Positive Decimals,1
+S4_reference_disjoint_control_44,train,skill,Order of Operations All,1
+S4_reference_disjoint_control_44,train,skill,Mean | Table,1
+S4_reference_disjoint_control_44,train,skill,Circumference,1
+S4_reference_disjoint_control_44,train,skill,Area Irregular Figure,1
+S4_reference_disjoint_control_44,train,skill,Perimeter of a Polygon,1
+S4_reference_disjoint_control_44,train,answer_type,algebra,69
+S4_reference_disjoint_control_44,train,answer_type,fill_in_1,10
+S4_reference_disjoint_control_44,train,answer_type,choose_1,5
+S4_reference_disjoint_control_44,train,answer_type,choose_n,1
+S4_reference_disjoint_control_44,validation,skill,General Mathematics,8
+S4_reference_disjoint_control_44,validation,skill,Equation Solving Two or Fewer Steps,3
+S4_reference_disjoint_control_44,validation,skill,Pattern Finding  | Subtraction Whole Numbers,2
+S4_reference_disjoint_control_44,validation,skill,Multiplication and Division Integers,2
+S4_reference_disjoint_control_44,validation,skill,Prime Number,1
+S4_reference_disjoint_control_44,validation,skill,Proportion,1
+S4_reference_disjoint_control_44,validation,skill,Algebraic Solving,1
+S4_reference_disjoint_control_44,validation,skill,Addition and Subtraction Integers,1
+S4_reference_disjoint_control_44,validation,skill,Percent Of | Venn Diagram,1
+S4_reference_disjoint_control_44,validation,skill,Probability of Two Distinct Events,1
+S4_reference_disjoint_control_44,validation,skill,Least Common Multiple,1
+S4_reference_disjoint_control_44,validation,skill,Absolute Value | Addition Whole Numbers,1
+S4_reference_disjoint_control_44,validation,skill,Multiplication Fractions,1
+S4_reference_disjoint_control_44,validation,skill,Surface Area Rectangular Prism,1
+S4_reference_disjoint_control_44,validation,skill,Unit Conversion Within a System,1
+S4_reference_disjoint_control_44,validation,skill,Conversion of Fraction Decimals Percents,1
+S4_reference_disjoint_control_44,validation,skill,Absolute Value,1
+S4_reference_disjoint_control_44,validation,skill,Probability of a Single Event,1
+S4_reference_disjoint_control_44,validation,skill,Surface Area Cylinder,1
+S4_reference_disjoint_control_44,validation,skill,Range,1
+S4_reference_disjoint_control_44,validation,skill,Solving for a variable,1
+S4_reference_disjoint_control_44,validation,answer_type,algebra,21
+S4_reference_disjoint_control_44,validation,answer_type,choose_1,8
+S4_reference_disjoint_control_44,validation,answer_type,fill_in_1,3
+S4_reference_disjoint_control_44,test,skill,General Mathematics,21
+S4_reference_disjoint_control_44,test,skill,Equation Solving Two or Fewer Steps,5
+S4_reference_disjoint_control_44,test,skill,Addition and Subtraction Integers,4
+S4_reference_disjoint_control_44,test,skill,Conversion of Fraction Decimals Percents,3
+S4_reference_disjoint_control_44,test,skill,Addition and Subtraction Positive Decimals,3
+S4_reference_disjoint_control_44,test,skill,Divisibility Rules,2
+S4_reference_disjoint_control_44,test,skill,Volume Sphere,2
+S4_reference_disjoint_control_44,test,skill,Absolute Value | Subtraction Whole Numbers,2
+S4_reference_disjoint_control_44,test,skill,Percent Of,2
+S4_reference_disjoint_control_44,test,skill,Addition and Subtraction Fractions,2
+S4_reference_disjoint_control_44,test,skill,Area Circle,1
+S4_reference_disjoint_control_44,test,skill,Finding Percents,1
+S4_reference_disjoint_control_44,test,skill,Ordering Fractions | Ordering Positive Decimals,1
+S4_reference_disjoint_control_44,test,skill,Solving for a variable,1
+S4_reference_disjoint_control_44,test,skill,Proportion,1
+S4_reference_disjoint_control_44,test,skill,Write Linear Equation from Situation,1
+S4_reference_disjoint_control_44,test,skill,D.4.8-understanding-concept-of-probabilities,1
+S4_reference_disjoint_control_44,test,skill,Scientific Notation,1
+S4_reference_disjoint_control_44,test,skill,"Order of Operations +,-,/,* () positive reals",1
+S4_reference_disjoint_control_44,test,skill,Range,1
+S4_reference_disjoint_control_44,test,skill,Box and Whisker | Range,1
+S4_reference_disjoint_control_44,test,skill,Ordering Integers | Ordering Real Numbers | Square Root,1
+S4_reference_disjoint_control_44,test,skill,Division Fractions,1
+S4_reference_disjoint_control_44,test,skill,Ordering Positive Decimals,1
+S4_reference_disjoint_control_44,test,skill,Mean,1
+S4_reference_disjoint_control_44,test,skill,Multiplication Fractions,1
+S4_reference_disjoint_control_44,test,skill,Probability of a Single Event,1
+S4_reference_disjoint_control_44,test,skill,Pythagorean Theorem,1
+S4_reference_disjoint_control_44,test,answer_type,algebra,43
+S4_reference_disjoint_control_44,test,answer_type,fill_in_1,13
+S4_reference_disjoint_control_44,test,answer_type,choose_1,8

@@ -1,0 +1,15 @@
+scenario,split,cases,unique_prompts,mean_words,mean_reference_words,mean_generated_tokens,empty_outputs,token_limit_outputs,eos_outputs
+S1_original,validation,66,66,25.560606060606062,27.242424242424242,30.454545454545453,0,0,66
+S1_original,test,64,64,26.453125,26.71875,31.984375,0,0,64
+S2_nan_filtered,validation,54,54,26.314814814814813,27.296296296296298,30.64814814814815,0,0,54
+S2_nan_filtered,test,43,43,24.069767441860463,26.58139534883721,29.11627906976744,0,0,43
+S3_problem_disjoint,validation,65,65,24.56923076923077,27.246153846153845,29.43076923076923,0,0,65
+S3_problem_disjoint,test,64,64,25.234375,26.71875,30.453125,0,0,64
+S4_reference_disjoint,validation,32,32,25.9375,28.0,31.25,0,0,32
+S4_reference_disjoint,test,64,64,26.5625,26.71875,31.875,0,0,64
+S4_reference_disjoint_control_42,validation,32,32,29.0,26.34375,35.1875,0,2,30
+S4_reference_disjoint_control_42,test,64,64,26.046875,26.71875,31.265625,0,0,64
+S4_reference_disjoint_control_43,validation,32,32,27.71875,27.6875,34.40625,0,0,32
+S4_reference_disjoint_control_43,test,64,64,23.28125,26.71875,28.265625,0,0,64
+S4_reference_disjoint_control_44,validation,32,32,28.71875,27.3125,34.71875,0,1,31
+S4_reference_disjoint_control_44,test,64,64,26.203125,26.71875,31.78125,0,2,62

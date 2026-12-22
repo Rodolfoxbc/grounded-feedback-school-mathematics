@@ -1,0 +1,10 @@
+﻿group,short_condition,long_condition,cases,prefix_compatible_rate,short_eos_cases,short_eos_consistency_rate
+S1_original,B2_cap_64,B3_cap_240,64,1.0,64,1.0
+S1_original,B2_cap_64,B4_repeat_120,64,1.0,64,1.0
+S1_original,B4_repeat_120,B3_cap_240,64,1.0,64,1.0
+S4_reference_disjoint,B2_cap_64,B3_cap_240,64,1.0,61,1.0
+S4_reference_disjoint,B2_cap_64,B4_repeat_120,64,1.0,61,1.0
+S4_reference_disjoint,B4_repeat_120,B3_cap_240,64,1.0,64,1.0
+zero_shot,B2_cap_64,B3_cap_240,64,1.0,0,
+zero_shot,B2_cap_64,B4_repeat_120,64,1.0,0,
+zero_shot,B4_repeat_120,B3_cap_240,64,1.0,6,1.0

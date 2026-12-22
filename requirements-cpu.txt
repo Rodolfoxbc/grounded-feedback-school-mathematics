@@ -1,0 +1,8 @@
+# Versions tested on CPU during release packaging, for input recovery, 00–01 and figures.
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
+ipython==9.19.1
+jupyterlab
+ipykernel

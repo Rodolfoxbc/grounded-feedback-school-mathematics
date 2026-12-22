@@ -1,0 +1,16 @@
+stage,seconds
+embedding_model_and_encoding,10.412311499996576
+S1_original,0.2519630999886431
+S2_nan_filtered,0.1590736000216566
+S3_problem_disjoint,0.1947354999720119
+S4_reference_disjoint,0.1021580999949947
+S2_nan_filtered_control_42,0.14771360001759604
+S2_nan_filtered_control_43,0.14367140003014356
+S2_nan_filtered_control_44,0.14718999998876825
+S3_problem_disjoint_control_42,0.1923933999496512
+S3_problem_disjoint_control_43,0.19744459999492392
+S3_problem_disjoint_control_44,0.19080440001562238
+S4_reference_disjoint_control_42,0.10602099995594472
+S4_reference_disjoint_control_43,0.10079719999339432
+S4_reference_disjoint_control_44,0.1055103000253439
+total_wall_clock,40.526436700019985

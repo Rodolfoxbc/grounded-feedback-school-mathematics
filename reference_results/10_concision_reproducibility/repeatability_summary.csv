@@ -1,0 +1,4 @@
+﻿group,cases,exact_text_match_rate,normalized_match_rate,token_count_match_rate,termination_match_rate,mean_word_delta,mean_mpnet_delta
+S1_original,64,1.0,1.0,1.0,1.0,0.0,0.0
+S4_reference_disjoint,64,1.0,1.0,1.0,1.0,0.0,0.0
+zero_shot,64,1.0,1.0,1.0,1.0,0.0,0.0

@@ -1,0 +1,24 @@
+# Downloaded data and generated experiments (not committed)
+/data/*
+!/data/.gitkeep
+/outputs/*
+!/outputs/.gitkeep
+/audit_outputs/
+/experimental_outputs/
+/models/
+/cache/
+**/cache/
+**/.cache/
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.zip
+.DS_Store
+Thumbs.db

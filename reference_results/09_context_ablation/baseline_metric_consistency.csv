@@ -1,0 +1,10 @@
+﻿metric,eligible,mean_absolute_difference,max_absolute_difference
+exact_match,854,0.0,0.0
+token_f1,854,2.619554326252565e-17,1.1102230246251565e-16
+rouge_l_f1,854,2.6349921464134827e-17,1.1102230246251565e-16
+word_count,854,0.0,0.0
+nan_output,854,0.0,0.0
+numeric_mention,826,0.0,0.0
+cued_numeric_mention,826,0.0,0.0
+semantic_minilm,854,3.631067499805417e-08,1.7881393438168303e-07
+semantic_mpnet,854,2.933993273086581e-08,2.384185791015625e-07

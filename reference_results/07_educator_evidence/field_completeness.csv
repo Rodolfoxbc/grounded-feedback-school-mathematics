@@ -1,0 +1,14 @@
+﻿field,cases,nonblank,blank,literal_nan_cases,distinct_nonblank_normalized
+case_id,500,500,0,0,500
+user_id,500,500,0,0,393
+problem_id,500,500,0,0,486
+skill,500,365,135,0,87
+answer_type,500,500,0,0,4
+attempts,500,500,0,0,21
+hint_count,500,500,0,0,8
+problem_text,500,500,0,135,448
+expected_answer,500,500,0,0,292
+student_answer,500,500,0,0,182
+misconception_label,500,500,0,135,63
+teacher_feedback_human,500,500,0,135,105
+reviewer_status,500,500,0,0,1

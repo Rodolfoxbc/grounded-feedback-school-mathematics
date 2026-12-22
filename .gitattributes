@@ -1,0 +1,8 @@
+# Preserve historical snapshot bytes and notebook JSON across Git clients.
+reference_results/** -text
+provenance/** -text
+*.ipynb -text
+*.pdf binary
+*.png binary
+*.py text eol=lf
+*.md text eol=lf
